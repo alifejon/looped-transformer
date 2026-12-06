@@ -1,0 +1,123 @@
+{
+  "label": "Looped-Strict-2x (14u, No LoRA)",
+  "num_loops": null,
+  "ko_ppl": {
+    "nll": 2.0509220951923886,
+    "ppl": 7.775067153953138,
+    "tokens": 32704
+  },
+  "en_ppl": {
+    "nll": 4.274241572490177,
+    "ppl": 71.82564410254099,
+    "tokens": 32704
+  },
+  "kmmlu": {
+    "acc": 0.2575,
+    "correct": 206,
+    "total": 800,
+    "by_group": {
+      "Biology": 0.175,
+      "Chemistry": 0.275,
+      "Computer-Science": 0.3375,
+      "Math": 0.225,
+      "Political-Science-and-Sociology": 0.2625,
+      "Psychology": 0.225,
+      "Education": 0.2625,
+      "Law": 0.275,
+      "Economics": 0.275,
+      "Korean-History": 0.2625
+    }
+  },
+  "kobest": {
+    "avg": 0.5392,
+    "tasks": {
+      "boolq": {
+        "acc": 0.492,
+        "correct": 123,
+        "total": 250
+      },
+      "copa": {
+        "acc": 0.568,
+        "correct": 142,
+        "total": 250
+      },
+      "hellaswag": {
+        "acc": 0.424,
+        "correct": 106,
+        "total": 250
+      },
+      "sentineg": {
+        "acc": 0.7,
+        "correct": 175,
+        "total": 250
+      },
+      "wic": {
+        "acc": 0.512,
+        "correct": 128,
+        "total": 250
+      }
+    }
+  },
+  "haerae": {
+    "acc": 0.18833333333333332,
+    "correct": 113,
+    "total": 600,
+    "by_group": {
+      "history": 0.09,
+      "loan_words": 0.17,
+      "general_knowledge": 0.15,
+      "standard_nomenclature": 0.24,
+      "rare_words": 0.29,
+      "reading_comprehension": 0.19
+    }
+  },
+  "arc_easy": {
+    "acc": 0.3925,
+    "correct": 157,
+    "total": 400
+  },
+  "mean_acc": 0.3443833333333333,
+  "efficiency": {
+    "total_params": 377566208,
+    "non_embed_params": 264320000,
+    "weight_mb": 720.150390625,
+    "prefill_tok_s": 5536.982452109883,
+    "decode_tok_s": 180.478564292384,
+    "peak_gpu_mb": 2514.2487564086914
+  },
+  "elapsed_sec": 261.3377351760864,
+  "qualitative_generations": [
+    {
+      "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+      "output": " 대한민국의 한글은 1995년 10월 10일에 창제되었습니다. 한글은 1995년 10월 10일에 창제되었으며, 한글의 과학적 원리를 간단히 설명해 주세요. 한글의 과학적 원리는 한글의 자음과 모음, 그리고 한글의 자음과 모음으로 구성되어 있습니다. 한글의 과학적 원리는 한글의 자음과 모음, 그리고 한글의 자음과 모음으로"
+    },
+    {
+      "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+      "output": " 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 설명해 주세요. 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 합니다. 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 하며, 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 합니다. 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 하며, 트랜스포머는 트랜스포머의 출력을"
+    },
+    {
+      "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+      "output": " 철수는 12개를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고"
+    }
+  ],
+  "train_meta": {
+    "run_name": "looped_strict_2x",
+    "steps": 600,
+    "tokens_trained": 614400,
+    "peak_lr": 2.5e-05,
+    "kl_weight": 0.75,
+    "temp": 1.0,
+    "multi_loop_weights": null,
+    "params": {
+      "total": 377566208,
+      "embed": 113246208,
+      "unique_layers": 264269824,
+      "step_norms": 49152,
+      "lora": 0,
+      "gates": 0,
+      "non_embed": 264320000
+    },
+    "elapsed_sec": 549.9194979667664
+  },
+  "slug": "looped_strict_2x"
+}

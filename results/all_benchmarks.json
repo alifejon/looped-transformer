@@ -1,0 +1,1264 @@
+[
+  {
+    "label": "Standard-24L (Original HyperCLOVAX-0.5B)",
+    "num_loops": null,
+    "ko_ppl": {
+      "nll": 1.9428275867917533,
+      "ppl": 6.978455287673838,
+      "tokens": 32704
+    },
+    "en_ppl": {
+      "nll": 4.085020957394355,
+      "ppl": 59.44318351242846,
+      "tokens": 32704
+    },
+    "kmmlu": {
+      "acc": 0.30125,
+      "correct": 241,
+      "total": 800,
+      "by_group": {
+        "Biology": 0.1625,
+        "Chemistry": 0.2625,
+        "Computer-Science": 0.4125,
+        "Math": 0.2625,
+        "Political-Science-and-Sociology": 0.4,
+        "Psychology": 0.3,
+        "Education": 0.3625,
+        "Law": 0.1875,
+        "Economics": 0.35,
+        "Korean-History": 0.3125
+      }
+    },
+    "kobest": {
+      "avg": 0.6656,
+      "tasks": {
+        "boolq": {
+          "acc": 0.644,
+          "correct": 161,
+          "total": 250
+        },
+        "copa": {
+          "acc": 0.684,
+          "correct": 171,
+          "total": 250
+        },
+        "hellaswag": {
+          "acc": 0.508,
+          "correct": 127,
+          "total": 250
+        },
+        "sentineg": {
+          "acc": 0.972,
+          "correct": 243,
+          "total": 250
+        },
+        "wic": {
+          "acc": 0.52,
+          "correct": 130,
+          "total": 250
+        }
+      }
+    },
+    "haerae": {
+      "acc": 0.5666666666666667,
+      "correct": 340,
+      "total": 600,
+      "by_group": {
+        "history": 0.56,
+        "loan_words": 0.79,
+        "general_knowledge": 0.3,
+        "standard_nomenclature": 0.71,
+        "rare_words": 0.66,
+        "reading_comprehension": 0.38
+      }
+    },
+    "arc_easy": {
+      "acc": 0.645,
+      "correct": 258,
+      "total": 400
+    },
+    "mean_acc": 0.5446291666666667,
+    "efficiency": {
+      "total_params": 566281216,
+      "non_embed_params": 453035008,
+      "weight_mb": 1080.095703125,
+      "prefill_tok_s": 5105.004763213205,
+      "decode_tok_s": 138.96635629936762,
+      "peak_gpu_mb": 1794.0983657836914
+    },
+    "elapsed_sec": 427.4532690048218,
+    "qualitative_generations": [
+      {
+        "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+        "output": " 대한민국의 한글을 창제한 왕은 세종대왕입니다. 한글의 과학적 원리는 자음과 모음의 결합으로 이루어진 음절이 발음 기관의 모양을 본뜬다는 것입니다. 한글은 28개의 자음과 10개의 모음을 사용하여 1,000개의 단어를 만들 수 있으며, 이는 세계에서 가장 과학적이고 효율적인 문자 체계 중 하나로 평가받고 있습니다. 또한, 한글은 한글 맞춤법, 한글 법전, 한글 표�"
+      },
+      {
+        "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+        "output": " 트랜스포머 모델에서 어텐션 메커니즘은 주로 신경망의 출력층에서 중요한 역할을 합니다. 이 메커니즘은 입력된 데이터의 중요도를 평가하고, 그 중요도에 따라 출력값을 조정하는 기능을 수행합니다. 어텐션 메커니즘은 주로 두 가지 방식으로 작동합니다: 1) 평균 어텐션(Average Attention)과 2) 절대 어텐션(Absolute Attention)이 있습니다. 평균"
+      },
+      {
+        "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+        "output": " 철수가 지금 가진 사과는 30개입니다. 단계별로 풀어보겠습니다.\n\n1. 철수가 처음에 가진 사과의 수는 12개입니다.\n2. 철수가 영희에게 사과를 준 후, 철수가 가진 사과의 수는 30개가 됩니다.\n\n따라서, 철수가 지금 가진 사과는 30개입니다. 단계별로 풀어보았습니다.\nassistant\n1. 철수가 처음에 가진 사과의 수는 12개입니다.\n"
+      }
+    ],
+    "model_id": "naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-0.5B"
+  },
+  {
+    "label": "ZeroShot-Strict-2x (P2+C10x2+D2, last)",
+    "num_loops": null,
+    "ko_ppl": {
+      "nll": 5.5267927016764,
+      "ppl": 251.33650576727553,
+      "tokens": 32704
+    },
+    "en_ppl": {
+      "nll": 8.32900454526778,
+      "ppl": 4142.292035013941,
+      "tokens": 32704
+    },
+    "kmmlu": {
+      "acc": 0.205,
+      "correct": 164,
+      "total": 800,
+      "by_group": {
+        "Biology": 0.2375,
+        "Chemistry": 0.15,
+        "Computer-Science": 0.1375,
+        "Math": 0.2875,
+        "Political-Science-and-Sociology": 0.2,
+        "Psychology": 0.2,
+        "Education": 0.2625,
+        "Law": 0.1625,
+        "Economics": 0.2,
+        "Korean-History": 0.2125
+      }
+    },
+    "kobest": {
+      "avg": 0.46719999999999995,
+      "tasks": {
+        "boolq": {
+          "acc": 0.46,
+          "correct": 115,
+          "total": 250
+        },
+        "copa": {
+          "acc": 0.496,
+          "correct": 124,
+          "total": 250
+        },
+        "hellaswag": {
+          "acc": 0.36,
+          "correct": 90,
+          "total": 250
+        },
+        "sentineg": {
+          "acc": 0.516,
+          "correct": 129,
+          "total": 250
+        },
+        "wic": {
+          "acc": 0.504,
+          "correct": 126,
+          "total": 250
+        }
+      }
+    },
+    "haerae": {
+      "acc": 0.16666666666666666,
+      "correct": 100,
+      "total": 600,
+      "by_group": {
+        "history": 0.11,
+        "loan_words": 0.15,
+        "general_knowledge": 0.14,
+        "standard_nomenclature": 0.14,
+        "rare_words": 0.27,
+        "reading_comprehension": 0.19
+      }
+    },
+    "arc_easy": {
+      "acc": 0.32,
+      "correct": 128,
+      "total": 400
+    },
+    "mean_acc": 0.2897166666666666,
+    "efficiency": {
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "weight_mb": 720.150390625,
+      "prefill_tok_s": 5502.771245393446,
+      "decode_tok_s": 179.31406748715764,
+      "peak_gpu_mb": 2298.1530532836914
+    },
+    "elapsed_sec": 330.7345643043518,
+    "qualitative_generations": [
+      {
+        "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+        "output": " 이 문제는 해결되지 않은 문제: 이나 같은 풀이의 예시된 문제\n\n\n\n\n문제 1)의 해결에 가까운 문제가 있음\n\n\n\n문제\n문제 1)의 예시가 해당될 가능성이 있는 문제인 3가지의 문제인 경우 3)의 표 3)의 표 2의 문제인 경우 3)의 표 2번의 문제인 경우 3 3 3 2 2 2 2 "
+      },
+      {
+        "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+        "output": " 10000인 10000에 가까운 10000에 가까운 10000에 가까운 10000에 가까운 10000에 가까운 10000에 가까운 10000인 10000 10000 10000 10000 10000 10000 10000 10000 10000 10000 10000 10000 10000 10000  10000 10000  10000 10000 100"
+      },
+      {
+        "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+        "output": " 사과 1번과 는이 있는�인, 이 두 가지 경우에, 이보다, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 경우의 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이의 이 경우의 이 두"
+      }
+    ],
+    "slug": "zeroshot_strict_2x"
+  },
+  {
+    "label": "ZeroShot-Relaxed-SVD64 (avg+SVD r=64)",
+    "num_loops": null,
+    "ko_ppl": {
+      "nll": 11.395121714373625,
+      "ppl": 88887.04757994068,
+      "tokens": 32704
+    },
+    "en_ppl": {
+      "nll": 10.73233874296722,
+      "ppl": 45813.71332981144,
+      "tokens": 32704
+    },
+    "kmmlu": {
+      "acc": 0.2425,
+      "correct": 194,
+      "total": 800,
+      "by_group": {
+        "Biology": 0.2875,
+        "Chemistry": 0.2,
+        "Computer-Science": 0.05,
+        "Math": 0.2625,
+        "Political-Science-and-Sociology": 0.2375,
+        "Psychology": 0.2625,
+        "Education": 0.2625,
+        "Law": 0.3125,
+        "Economics": 0.3,
+        "Korean-History": 0.25
+      }
+    },
+    "kobest": {
+      "avg": 0.44160000000000005,
+      "tasks": {
+        "boolq": {
+          "acc": 0.492,
+          "correct": 123,
+          "total": 250
+        },
+        "copa": {
+          "acc": 0.456,
+          "correct": 114,
+          "total": 250
+        },
+        "hellaswag": {
+          "acc": 0.232,
+          "correct": 58,
+          "total": 250
+        },
+        "sentineg": {
+          "acc": 0.516,
+          "correct": 129,
+          "total": 250
+        },
+        "wic": {
+          "acc": 0.512,
+          "correct": 128,
+          "total": 250
+        }
+      }
+    },
+    "haerae": {
+      "acc": 0.20833333333333334,
+      "correct": 125,
+      "total": 600,
+      "by_group": {
+        "history": 0.23,
+        "loan_words": 0.23,
+        "general_knowledge": 0.18,
+        "standard_nomenclature": 0.21,
+        "rare_words": 0.16,
+        "reading_comprehension": 0.24
+      }
+    },
+    "arc_easy": {
+      "acc": 0.28,
+      "correct": 112,
+      "total": 400
+    },
+    "mean_acc": 0.29310833333333336,
+    "efficiency": {
+      "total_params": 410334208,
+      "non_embed_params": 297088000,
+      "weight_mb": 782.650390625,
+      "prefill_tok_s": 4816.004425495155,
+      "decode_tok_s": 135.36563943851175,
+      "peak_gpu_mb": 2399.1998977661133
+    },
+    "elapsed_sec": 298.7316951751709,
+    "qualitative_generations": [
+      {
+        "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+        "output": "coresNN�������OSOSOSOSUSOSUSOSUSOSUSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOS�OSOS��OSOS�"
+      },
+      {
+        "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+        "output": "구구구구구구구단구구구구구트트구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구망망단망단망단망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망"
+      },
+      {
+        "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+        "output": ")풀이)가풀이)가)가이므로이므로이므로이므로이므로이므로가이므로이므로이므로가이므로가가이므로가이므로가이므로가이므로가이므로가이므로이므로가이므로가이므로가이므로이므로이므로가이므로가이므로이므로이므로이므로이므로가이므로이므로가이므로이므로이므로이므로이므로가이므로이므로이므로이므로이므로이므로가가가가이므로이므로이므로가이므로이므로가이므로이므로이므로이므로가이므로이므로이므로이므로이므로이므로가가이므로이므로이므로이므로이므로"
+      }
+    ],
+    "slug": "zeroshot_relaxed_svd64"
+  },
+  {
+    "label": "Looped-Strict-2x (14u, No LoRA)",
+    "num_loops": null,
+    "ko_ppl": {
+      "nll": 2.0509220951923886,
+      "ppl": 7.775067153953138,
+      "tokens": 32704
+    },
+    "en_ppl": {
+      "nll": 4.274241572490177,
+      "ppl": 71.82564410254099,
+      "tokens": 32704
+    },
+    "kmmlu": {
+      "acc": 0.2575,
+      "correct": 206,
+      "total": 800,
+      "by_group": {
+        "Biology": 0.175,
+        "Chemistry": 0.275,
+        "Computer-Science": 0.3375,
+        "Math": 0.225,
+        "Political-Science-and-Sociology": 0.2625,
+        "Psychology": 0.225,
+        "Education": 0.2625,
+        "Law": 0.275,
+        "Economics": 0.275,
+        "Korean-History": 0.2625
+      }
+    },
+    "kobest": {
+      "avg": 0.5392,
+      "tasks": {
+        "boolq": {
+          "acc": 0.492,
+          "correct": 123,
+          "total": 250
+        },
+        "copa": {
+          "acc": 0.568,
+          "correct": 142,
+          "total": 250
+        },
+        "hellaswag": {
+          "acc": 0.424,
+          "correct": 106,
+          "total": 250
+        },
+        "sentineg": {
+          "acc": 0.7,
+          "correct": 175,
+          "total": 250
+        },
+        "wic": {
+          "acc": 0.512,
+          "correct": 128,
+          "total": 250
+        }
+      }
+    },
+    "haerae": {
+      "acc": 0.18833333333333332,
+      "correct": 113,
+      "total": 600,
+      "by_group": {
+        "history": 0.09,
+        "loan_words": 0.17,
+        "general_knowledge": 0.15,
+        "standard_nomenclature": 0.24,
+        "rare_words": 0.29,
+        "reading_comprehension": 0.19
+      }
+    },
+    "arc_easy": {
+      "acc": 0.3925,
+      "correct": 157,
+      "total": 400
+    },
+    "mean_acc": 0.3443833333333333,
+    "efficiency": {
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "weight_mb": 720.150390625,
+      "prefill_tok_s": 5536.982452109883,
+      "decode_tok_s": 180.478564292384,
+      "peak_gpu_mb": 2514.2487564086914
+    },
+    "elapsed_sec": 261.3377351760864,
+    "qualitative_generations": [
+      {
+        "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+        "output": " 대한민국의 한글은 1995년 10월 10일에 창제되었습니다. 한글은 1995년 10월 10일에 창제되었으며, 한글의 과학적 원리를 간단히 설명해 주세요. 한글의 과학적 원리는 한글의 자음과 모음, 그리고 한글의 자음과 모음으로 구성되어 있습니다. 한글의 과학적 원리는 한글의 자음과 모음, 그리고 한글의 자음과 모음으로"
+      },
+      {
+        "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+        "output": " 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 설명해 주세요. 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 합니다. 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 하며, 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 합니다. 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 하며, 트랜스포머는 트랜스포머의 출력을"
+      },
+      {
+        "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+        "output": " 철수는 12개를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고 있습니다. 철수는 12개의 사과를 가지고"
+      }
+    ],
+    "train_meta": {
+      "run_name": "looped_strict_2x",
+      "steps": 600,
+      "tokens_trained": 614400,
+      "peak_lr": 2.5e-05,
+      "kl_weight": 0.75,
+      "temp": 1.0,
+      "multi_loop_weights": null,
+      "params": {
+        "total": 377566208,
+        "embed": 113246208,
+        "unique_layers": 264269824,
+        "step_norms": 49152,
+        "lora": 0,
+        "gates": 0,
+        "non_embed": 264320000
+      },
+      "elapsed_sec": 549.9194979667664
+    },
+    "slug": "looped_strict_2x"
+  },
+  {
+    "label": "Looped-Relaxed-Zero-2x (14u, last+ZeroLoRA64)",
+    "num_loops": null,
+    "ko_ppl": {
+      "nll": 2.030909185540186,
+      "ppl": 7.621012123924788,
+      "tokens": 32704
+    },
+    "en_ppl": {
+      "nll": 4.26466020259372,
+      "ppl": 71.14074242613643,
+      "tokens": 32704
+    },
+    "kmmlu": {
+      "acc": 0.2425,
+      "correct": 194,
+      "total": 800,
+      "by_group": {
+        "Biology": 0.1625,
+        "Chemistry": 0.2125,
+        "Computer-Science": 0.3125,
+        "Math": 0.2,
+        "Political-Science-and-Sociology": 0.275,
+        "Psychology": 0.2125,
+        "Education": 0.2875,
+        "Law": 0.15,
+        "Economics": 0.2875,
+        "Korean-History": 0.325
+      }
+    },
+    "kobest": {
+      "avg": 0.5096,
+      "tasks": {
+        "boolq": {
+          "acc": 0.492,
+          "correct": 123,
+          "total": 250
+        },
+        "copa": {
+          "acc": 0.544,
+          "correct": 136,
+          "total": 250
+        },
+        "hellaswag": {
+          "acc": 0.432,
+          "correct": 108,
+          "total": 250
+        },
+        "sentineg": {
+          "acc": 0.568,
+          "correct": 142,
+          "total": 250
+        },
+        "wic": {
+          "acc": 0.512,
+          "correct": 128,
+          "total": 250
+        }
+      }
+    },
+    "haerae": {
+      "acc": 0.18666666666666668,
+      "correct": 112,
+      "total": 600,
+      "by_group": {
+        "history": 0.1,
+        "loan_words": 0.18,
+        "general_knowledge": 0.17,
+        "standard_nomenclature": 0.23,
+        "rare_words": 0.27,
+        "reading_comprehension": 0.17
+      }
+    },
+    "arc_easy": {
+      "acc": 0.385,
+      "correct": 154,
+      "total": 400
+    },
+    "mean_acc": 0.3309416666666667,
+    "efficiency": {
+      "total_params": 410334208,
+      "non_embed_params": 297088000,
+      "weight_mb": 782.650390625,
+      "prefill_tok_s": 4949.106670309915,
+      "decode_tok_s": 135.8708753518544,
+      "peak_gpu_mb": 2614.3112258911133
+    },
+    "elapsed_sec": 332.5136733055115,
+    "qualitative_generations": [
+      {
+        "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+        "output": " 대한민국의 한글을 창제한 왕은 조선의 5대 왕으로, 조선의 역사와 문화를 이해하는 데 중요한 역할을 했습니다. 그는 한글의 창제 왕으로, 한글의 과학적 원리를 단순화하여 한글의 창제를 용이하게 했습니다. 또한, 그는 한글의 역사와 문화를 이해하는 데 중요한 역할을 했습니다. 따라서, 대한민국의 한글을 창제한 왕은 한글의 역사와 문화를 이해하는 데 중요한 역할을 했습니다."
+      },
+      {
+        "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+        "output": " 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 설명해 주세요. 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 합니다. 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 하며, 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 합니다. 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 하며, 트랜스포머는 트랜스포머의 출력을"
+      },
+      {
+        "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+        "output": " 철수는 사과 12개를 가지고 있었습니다. 철수는 사과 12개를 가지고 있었기 때문에, 철수가 12개를 가지고 있다는 것은 사실입니다. 철수는 사과 12개를 가지고 있었기 때문에, 철수가 12개를 가지고 있다는 것은 사실입니다. 철수는 사과 12개를 가지고 있었기 때문에, 철수가 12개를 가지고 있다는 것은 사실입니다. 철수는 사과 12개를 가지고 있었기 때문에, 철수가 12개를 가지고 있다는 것은"
+      }
+    ],
+    "train_meta": {
+      "run_name": "looped_relaxed_zero_2x",
+      "steps": 600,
+      "tokens_trained": 614400,
+      "peak_lr": 2.5e-05,
+      "kl_weight": 0.75,
+      "temp": 1.0,
+      "multi_loop_weights": null,
+      "params": {
+        "total": 410334208,
+        "embed": 113246208,
+        "unique_layers": 264269824,
+        "step_norms": 49152,
+        "lora": 32768000,
+        "gates": 0,
+        "non_embed": 297088000
+      },
+      "elapsed_sec": 600.7470290660858
+    },
+    "slug": "looped_relaxed_zero_2x"
+  },
+  {
+    "label": "Looped-Relaxed-SVD-2x (14u, avg+SVDLoRA64)",
+    "num_loops": null,
+    "ko_ppl": {
+      "nll": 2.3501313987776724,
+      "ppl": 10.486947606296598,
+      "tokens": 32704
+    },
+    "en_ppl": {
+      "nll": 4.6973943840967465,
+      "ppl": 109.66106525566576,
+      "tokens": 32704
+    },
+    "kmmlu": {
+      "acc": 0.205,
+      "correct": 164,
+      "total": 800,
+      "by_group": {
+        "Biology": 0.1375,
+        "Chemistry": 0.075,
+        "Computer-Science": 0.25,
+        "Math": 0.275,
+        "Political-Science-and-Sociology": 0.225,
+        "Psychology": 0.225,
+        "Education": 0.225,
+        "Law": 0.1625,
+        "Economics": 0.2625,
+        "Korean-History": 0.2125
+      }
+    },
+    "kobest": {
+      "avg": 0.4888,
+      "tasks": {
+        "boolq": {
+          "acc": 0.492,
+          "correct": 123,
+          "total": 250
+        },
+        "copa": {
+          "acc": 0.532,
+          "correct": 133,
+          "total": 250
+        },
+        "hellaswag": {
+          "acc": 0.392,
+          "correct": 98,
+          "total": 250
+        },
+        "sentineg": {
+          "acc": 0.516,
+          "correct": 129,
+          "total": 250
+        },
+        "wic": {
+          "acc": 0.512,
+          "correct": 128,
+          "total": 250
+        }
+      }
+    },
+    "haerae": {
+      "acc": 0.185,
+      "correct": 111,
+      "total": 600,
+      "by_group": {
+        "history": 0.1,
+        "loan_words": 0.18,
+        "general_knowledge": 0.15,
+        "standard_nomenclature": 0.23,
+        "rare_words": 0.26,
+        "reading_comprehension": 0.19
+      }
+    },
+    "arc_easy": {
+      "acc": 0.3425,
+      "correct": 137,
+      "total": 400
+    },
+    "mean_acc": 0.305325,
+    "efficiency": {
+      "total_params": 410334208,
+      "non_embed_params": 297088000,
+      "weight_mb": 782.650390625,
+      "prefill_tok_s": 4959.744456941121,
+      "decode_tok_s": 135.4391296338729,
+      "peak_gpu_mb": 2613.1549758911133
+    },
+    "elapsed_sec": 303.5481719970703,
+    "qualitative_generations": [
+      {
+        "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+        "output": " 대한민국의 한글을 창제한 왕은 19세기 말부터 20세기 중반까지 한글을 창제한 왕으로 여겨졌습니다. 그는 19세기 말부터 20세기 중반까지 한글을 창제한 왕으로 여겨졌습니다. 그는 19세기 말 이후 20세기 중반까지 한글을 창제한 왕으로 여겨졌습니다. 그는 19세기 말 이후 20세기 중반까지 한글을 창제한 왕으로 여겨졌습니다. 그는 19세기 말 이후 20세기 중반"
+      },
+      {
+        "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+        "output": " 트랜스포머는 일반적으로 트랜스포머의 핵심 구성 요소로, 모델의 성능과 효율성을 향상시키는 데 중요한 역할을 합니다. 트랜스포머는 모델의 성능과 효율성을 향상시키는 데 중요한 역할을 합니다. 또한, 트랜스포머는 모델의 성능과 효율성을 향상시키는 데 중요한 역할을 합니다. 트랜스포머는 모델의 성능과 효율성을 향상시키는 데 중요한 역할을 합니다."
+      },
+      {
+        "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+        "output": " 철수는 사과 12개를 가지고 있습니다. 사과 12개는 12개의 사과를 가지고 있습니다. 사과 12개는 12개의 사과를 가지고 있습니다. 사과 12개는 12개의 사과를 가지고 있습니다. 사과 12개는 12개의 사과를 가지고 있습니다. 사과 12개는 12개의 사과를 가지고 있습니다. 사과 12개는 12개의 사과를 가지고 있습니다. 사과 12개는 12개의 사과"
+      }
+    ],
+    "train_meta": {
+      "run_name": "looped_relaxed_svd_2x",
+      "steps": 600,
+      "tokens_trained": 614400,
+      "peak_lr": 2.5e-05,
+      "kl_weight": 0.75,
+      "temp": 1.0,
+      "multi_loop_weights": null,
+      "params": {
+        "total": 410334208,
+        "embed": 113246208,
+        "unique_layers": 264269824,
+        "step_norms": 49152,
+        "lora": 32768000,
+        "gates": 0,
+        "non_embed": 297088000
+      },
+      "elapsed_sec": 606.4378931522369
+    },
+    "slug": "looped_relaxed_svd_2x"
+  },
+  {
+    "label": "Looped-Adaptive-3x (12u, k=1, depth=12)",
+    "num_loops": 1,
+    "ko_ppl": {
+      "nll": 2.3163931337121415,
+      "ppl": 10.139038120092744,
+      "tokens": 32704
+    },
+    "en_ppl": {
+      "nll": 4.7178076876586195,
+      "ppl": 111.92261417970195,
+      "tokens": 32704
+    },
+    "kmmlu": {
+      "acc": 0.29625,
+      "correct": 237,
+      "total": 800,
+      "by_group": {
+        "Biology": 0.2875,
+        "Chemistry": 0.3875,
+        "Computer-Science": 0.3375,
+        "Math": 0.2875,
+        "Political-Science-and-Sociology": 0.2875,
+        "Psychology": 0.2625,
+        "Education": 0.2375,
+        "Law": 0.3,
+        "Economics": 0.2875,
+        "Korean-History": 0.2875
+      }
+    },
+    "kobest": {
+      "avg": 0.5488000000000001,
+      "tasks": {
+        "boolq": {
+          "acc": 0.516,
+          "correct": 129,
+          "total": 250
+        },
+        "copa": {
+          "acc": 0.528,
+          "correct": 132,
+          "total": 250
+        },
+        "hellaswag": {
+          "acc": 0.392,
+          "correct": 98,
+          "total": 250
+        },
+        "sentineg": {
+          "acc": 0.772,
+          "correct": 193,
+          "total": 250
+        },
+        "wic": {
+          "acc": 0.536,
+          "correct": 134,
+          "total": 250
+        }
+      }
+    },
+    "haerae": {
+      "acc": 0.225,
+      "correct": 135,
+      "total": 600,
+      "by_group": {
+        "history": 0.23,
+        "loan_words": 0.23,
+        "general_knowledge": 0.35,
+        "standard_nomenclature": 0.12,
+        "rare_words": 0.18,
+        "reading_comprehension": 0.24
+      }
+    },
+    "arc_easy": {
+      "acc": 0.3425,
+      "correct": 137,
+      "total": 400
+    },
+    "mean_acc": 0.35313750000000005,
+    "efficiency": {
+      "total_params": 369304576,
+      "non_embed_params": 256058368,
+      "weight_mb": 704.392578125,
+      "prefill_tok_s": 9018.10227275044,
+      "decode_tok_s": 261.0081811311644,
+      "peak_gpu_mb": 2440.7096633911133
+    },
+    "elapsed_sec": 239.7513039112091,
+    "train_meta": {
+      "run_name": "looped_adaptive_3x",
+      "steps": 600,
+      "tokens_trained": 614400,
+      "peak_lr": 2.5e-05,
+      "kl_weight": 0.75,
+      "temp": 1.0,
+      "multi_loop_weights": {
+        "1": 0.1,
+        "2": 0.2,
+        "3": 0.7
+      },
+      "params": {
+        "total": 369304576,
+        "embed": 113246208,
+        "unique_layers": 226516992,
+        "step_norms": 49152,
+        "lora": 29491200,
+        "gates": 0,
+        "non_embed": 256058368
+      },
+      "elapsed_sec": 806.5622107982635
+    },
+    "slug": "looped_adaptive_3x_k1"
+  },
+  {
+    "label": "Looped-Adaptive-3x (12u, k=2, depth=18)",
+    "num_loops": 2,
+    "ko_ppl": {
+      "nll": 2.223405789489149,
+      "ppl": 9.238742557009063,
+      "tokens": 32704
+    },
+    "en_ppl": {
+      "nll": 4.603620465720936,
+      "ppl": 99.8451479929228,
+      "tokens": 32704
+    },
+    "kmmlu": {
+      "acc": 0.3025,
+      "correct": 242,
+      "total": 800,
+      "by_group": {
+        "Biology": 0.2875,
+        "Chemistry": 0.3875,
+        "Computer-Science": 0.35,
+        "Math": 0.3,
+        "Political-Science-and-Sociology": 0.2875,
+        "Psychology": 0.3,
+        "Education": 0.2375,
+        "Law": 0.3,
+        "Economics": 0.2875,
+        "Korean-History": 0.2875
+      }
+    },
+    "kobest": {
+      "avg": 0.5576,
+      "tasks": {
+        "boolq": {
+          "acc": 0.5,
+          "correct": 125,
+          "total": 250
+        },
+        "copa": {
+          "acc": 0.548,
+          "correct": 137,
+          "total": 250
+        },
+        "hellaswag": {
+          "acc": 0.4,
+          "correct": 100,
+          "total": 250
+        },
+        "sentineg": {
+          "acc": 0.796,
+          "correct": 199,
+          "total": 250
+        },
+        "wic": {
+          "acc": 0.544,
+          "correct": 136,
+          "total": 250
+        }
+      }
+    },
+    "haerae": {
+      "acc": 0.20666666666666667,
+      "correct": 124,
+      "total": 600,
+      "by_group": {
+        "history": 0.22,
+        "loan_words": 0.24,
+        "general_knowledge": 0.29,
+        "standard_nomenclature": 0.17,
+        "rare_words": 0.17,
+        "reading_comprehension": 0.15
+      }
+    },
+    "arc_easy": {
+      "acc": 0.3375,
+      "correct": 135,
+      "total": 400
+    },
+    "mean_acc": 0.35106666666666664,
+    "efficiency": {
+      "total_params": 369304576,
+      "non_embed_params": 256058368,
+      "weight_mb": 704.392578125,
+      "prefill_tok_s": 6249.789130572395,
+      "decode_tok_s": 182.68746117735262,
+      "peak_gpu_mb": 2528.7409133911133
+    },
+    "elapsed_sec": 236.41253304481506,
+    "train_meta": {
+      "run_name": "looped_adaptive_3x",
+      "steps": 600,
+      "tokens_trained": 614400,
+      "peak_lr": 2.5e-05,
+      "kl_weight": 0.75,
+      "temp": 1.0,
+      "multi_loop_weights": {
+        "1": 0.1,
+        "2": 0.2,
+        "3": 0.7
+      },
+      "params": {
+        "total": 369304576,
+        "embed": 113246208,
+        "unique_layers": 226516992,
+        "step_norms": 49152,
+        "lora": 29491200,
+        "gates": 0,
+        "non_embed": 256058368
+      },
+      "elapsed_sec": 806.5622107982635
+    },
+    "slug": "looped_adaptive_3x_k2"
+  },
+  {
+    "label": "Looped-Adaptive-3x (12u, k=3, depth=24)",
+    "num_loops": 3,
+    "ko_ppl": {
+      "nll": 2.2288968185156057,
+      "ppl": 9.289612296349114,
+      "tokens": 32704
+    },
+    "en_ppl": {
+      "nll": 4.600535831339439,
+      "ppl": 99.5376367403194,
+      "tokens": 32704
+    },
+    "kmmlu": {
+      "acc": 0.3025,
+      "correct": 242,
+      "total": 800,
+      "by_group": {
+        "Biology": 0.2875,
+        "Chemistry": 0.4,
+        "Computer-Science": 0.35,
+        "Math": 0.3,
+        "Political-Science-and-Sociology": 0.2875,
+        "Psychology": 0.2875,
+        "Education": 0.2375,
+        "Law": 0.3,
+        "Economics": 0.2875,
+        "Korean-History": 0.2875
+      }
+    },
+    "kobest": {
+      "avg": 0.5576000000000001,
+      "tasks": {
+        "boolq": {
+          "acc": 0.5,
+          "correct": 125,
+          "total": 250
+        },
+        "copa": {
+          "acc": 0.54,
+          "correct": 135,
+          "total": 250
+        },
+        "hellaswag": {
+          "acc": 0.388,
+          "correct": 97,
+          "total": 250
+        },
+        "sentineg": {
+          "acc": 0.804,
+          "correct": 201,
+          "total": 250
+        },
+        "wic": {
+          "acc": 0.556,
+          "correct": 139,
+          "total": 250
+        }
+      }
+    },
+    "haerae": {
+      "acc": 0.21833333333333332,
+      "correct": 131,
+      "total": 600,
+      "by_group": {
+        "history": 0.11,
+        "loan_words": 0.26,
+        "general_knowledge": 0.3,
+        "standard_nomenclature": 0.18,
+        "rare_words": 0.29,
+        "reading_comprehension": 0.17
+      }
+    },
+    "arc_easy": {
+      "acc": 0.345,
+      "correct": 138,
+      "total": 400
+    },
+    "mean_acc": 0.35585833333333333,
+    "efficiency": {
+      "total_params": 369304576,
+      "non_embed_params": 256058368,
+      "weight_mb": 704.392578125,
+      "prefill_tok_s": 5030.829931360599,
+      "decode_tok_s": 139.70537799096468,
+      "peak_gpu_mb": 2505.3971557617188
+    },
+    "elapsed_sec": 294.25603199005127,
+    "qualitative_generations": [
+      {
+        "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+        "output": " 대한민국의 한글은 19세기 10월 1일에 조선시대에 조선국왕이 조선국왕에게 조선국왕의 한글을 창제한 것으로 알려져 있습니다. 조선국왕은 조선국왕의 왕으로, 조선국왕의 한글을 조선국왕의 조선국왕에게 조선국왕의 한글을 창정한 것으로 알려져 있습니다. 조선국왕은 조선국왕의 조선국왕의 한글을 조선국왕의 조선국왕의 조선"
+      },
+      {
+        "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+        "output": " 트랜스포머(Transformer) 모델은 인공지능의 다양한 기능을 구현하는 데 중요한 역할을 합니다. 이 모델은 인공지능의 언어, 언어 패턴, 언어 구조 등을 이해하고, 인공지능의 언어 구조를 분석하는 데 사용됩니다. 트랜스포머는 인공지능의 언어 구조를 분석하고, 인공지능의 언어 패턴을 분석하며, 인공지능의 언어 구조를 분석하는 데 사용됩니다. 트랜스포머는 인공지능의 언어 구조를 분석하고, 인공지능의 언어 패턴을 분석하며, 인공지능"
+      },
+      {
+        "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+        "output": " 철수는 12개의 사과를 가지고 있었습니다. 영희에게 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 "
+      }
+    ],
+    "train_meta": {
+      "run_name": "looped_adaptive_3x",
+      "steps": 600,
+      "tokens_trained": 614400,
+      "peak_lr": 2.5e-05,
+      "kl_weight": 0.75,
+      "temp": 1.0,
+      "multi_loop_weights": {
+        "1": 0.1,
+        "2": 0.2,
+        "3": 0.7
+      },
+      "params": {
+        "total": 369304576,
+        "embed": 113246208,
+        "unique_layers": 226516992,
+        "step_norms": 49152,
+        "lora": 29491200,
+        "gates": 0,
+        "non_embed": 256058368
+      },
+      "elapsed_sec": 806.5622107982635
+    },
+    "slug": "looped_adaptive_3x_k3"
+  },
+  {
+    "label": "Looped-TTC-Gated (k=2, depth=28)",
+    "num_loops": 2,
+    "ko_ppl": {
+      "nll": 1.494271190665706,
+      "ppl": 4.456087730773083,
+      "tokens": 32704
+    },
+    "en_ppl": {
+      "nll": 3.7307135176985233,
+      "ppl": 41.70885755746023,
+      "tokens": 32704
+    },
+    "kmmlu": {
+      "acc": 0.27,
+      "correct": 216,
+      "total": 800,
+      "by_group": {
+        "Biology": 0.2375,
+        "Chemistry": 0.2125,
+        "Computer-Science": 0.35,
+        "Math": 0.2375,
+        "Political-Science-and-Sociology": 0.3,
+        "Psychology": 0.275,
+        "Education": 0.325,
+        "Law": 0.2125,
+        "Economics": 0.2625,
+        "Korean-History": 0.2875
+      }
+    },
+    "kobest": {
+      "avg": 0.6504000000000001,
+      "tasks": {
+        "boolq": {
+          "acc": 0.52,
+          "correct": 130,
+          "total": 250
+        },
+        "copa": {
+          "acc": 0.696,
+          "correct": 174,
+          "total": 250
+        },
+        "hellaswag": {
+          "acc": 0.54,
+          "correct": 135,
+          "total": 250
+        },
+        "sentineg": {
+          "acc": 0.976,
+          "correct": 244,
+          "total": 250
+        },
+        "wic": {
+          "acc": 0.52,
+          "correct": 130,
+          "total": 250
+        }
+      }
+    },
+    "haerae": {
+      "acc": 0.535,
+      "correct": 321,
+      "total": 600,
+      "by_group": {
+        "history": 0.57,
+        "loan_words": 0.78,
+        "general_knowledge": 0.29,
+        "standard_nomenclature": 0.64,
+        "rare_words": 0.6,
+        "reading_comprehension": 0.33
+      }
+    },
+    "arc_easy": {
+      "acc": 0.6025,
+      "correct": 241,
+      "total": 400
+    },
+    "mean_acc": 0.514475,
+    "efficiency": {
+      "total_params": 576191488,
+      "non_embed_params": 462945280,
+      "weight_mb": 1099.009765625,
+      "prefill_tok_s": 4672.143863054501,
+      "decode_tok_s": 149.32414770788276,
+      "peak_gpu_mb": 2889.071403503418
+    },
+    "elapsed_sec": 382.0736870765686,
+    "train_meta": {
+      "run_name": "looped_ttc_gated",
+      "steps": 350,
+      "tokens_trained": 716800,
+      "peak_lr": 0.00015,
+      "trainable_params": 9861120,
+      "params": {
+        "total": 576191488,
+        "embed": 113246208,
+        "unique_layers": 453033984,
+        "step_norms": 73728,
+        "lora": 9830400,
+        "gates": 6144,
+        "non_embed": 462945280
+      },
+      "elapsed_sec": 556.9961771965027
+    },
+    "slug": "looped_ttc_gated_k2"
+  },
+  {
+    "label": "Looped-TTC-Gated (k=3, depth=32)",
+    "num_loops": 3,
+    "ko_ppl": {
+      "nll": 1.4610402467432788,
+      "ppl": 4.310441119297321,
+      "tokens": 32704
+    },
+    "en_ppl": {
+      "nll": 3.6995979652479436,
+      "ppl": 40.4310464064378,
+      "tokens": 32704
+    },
+    "kmmlu": {
+      "acc": 0.30125,
+      "correct": 241,
+      "total": 800,
+      "by_group": {
+        "Biology": 0.2375,
+        "Chemistry": 0.3,
+        "Computer-Science": 0.4125,
+        "Math": 0.2625,
+        "Political-Science-and-Sociology": 0.325,
+        "Psychology": 0.2625,
+        "Education": 0.4,
+        "Law": 0.2875,
+        "Economics": 0.25,
+        "Korean-History": 0.275
+      }
+    },
+    "kobest": {
+      "avg": 0.6456000000000001,
+      "tasks": {
+        "boolq": {
+          "acc": 0.504,
+          "correct": 126,
+          "total": 250
+        },
+        "copa": {
+          "acc": 0.696,
+          "correct": 174,
+          "total": 250
+        },
+        "hellaswag": {
+          "acc": 0.532,
+          "correct": 133,
+          "total": 250
+        },
+        "sentineg": {
+          "acc": 0.976,
+          "correct": 244,
+          "total": 250
+        },
+        "wic": {
+          "acc": 0.52,
+          "correct": 130,
+          "total": 250
+        }
+      }
+    },
+    "haerae": {
+      "acc": 0.545,
+      "correct": 327,
+      "total": 600,
+      "by_group": {
+        "history": 0.55,
+        "loan_words": 0.79,
+        "general_knowledge": 0.3,
+        "standard_nomenclature": 0.65,
+        "rare_words": 0.63,
+        "reading_comprehension": 0.35
+      }
+    },
+    "arc_easy": {
+      "acc": 0.61,
+      "correct": 244,
+      "total": 400
+    },
+    "mean_acc": 0.5254625,
+    "efficiency": {
+      "total_params": 576191488,
+      "non_embed_params": 462945280,
+      "weight_mb": 1099.009765625,
+      "prefill_tok_s": 4157.126858941713,
+      "decode_tok_s": 127.59642323138141,
+      "peak_gpu_mb": 2875.050895690918
+    },
+    "elapsed_sec": 388.3461308479309,
+    "qualitative_generations": [
+      {
+        "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+        "output": " 조선의 세종대왕은 한글을 창제한 왕입니다. 세종대왕은 백성들이 쉽게 읽고 쓸 수 있도록 한글을 창제하여, 조선의 문자 체계에 큰 획을 그었습니다. 세종대왕은 한글의 과학적 원리를 연구하여, 한글이 과학적이고 체계적인 문자임을 증명했습니다. 세종대왕은 한글을 창제한 후, 한글을 널리 보급하기 위해 노력했습니다.\n\n한글의 과학적 원리는"
+      },
+      {
+        "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+        "output": " 트랜스포머 모델에서 어텐션 메커니즘은 주로 두 개의 신경망 층 사이의 연결을 강화하는 데 사용됩니다. 이 메커니즘은 두 개의 신경망 층 사이의 연결을 강화하여, 두 신경망 층 사이의 연결이 강화되면, 두 신경망 층 사이의 연결이 강화되면, 두 신경망 층 사이의 연결이 강화되면, 두 신경망 층 사이의 연결이 강화되면, 두 신경망 층 사이의 연결이 강화되면,"
+      },
+      {
+        "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+        "output": " 철수가 지금 가진 사과는 12개입니다. 철수는 사과 12개를 가지고 있었습니다. 영희에게 사과 12개를 주고, 마트에서 사과 12개를 더 샀습니다. 철수가 지금 가진 사과는 12개입니다."
+      }
+    ],
+    "train_meta": {
+      "run_name": "looped_ttc_gated",
+      "steps": 350,
+      "tokens_trained": 716800,
+      "peak_lr": 0.00015,
+      "trainable_params": 9861120,
+      "params": {
+        "total": 576191488,
+        "embed": 113246208,
+        "unique_layers": 453033984,
+        "step_norms": 73728,
+        "lora": 9830400,
+        "gates": 6144,
+        "non_embed": 462945280
+      },
+      "elapsed_sec": 556.9961771965027
+    },
+    "slug": "looped_ttc_gated_k3"
+  }
+]

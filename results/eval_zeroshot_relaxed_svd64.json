@@ -1,0 +1,104 @@
+{
+  "label": "ZeroShot-Relaxed-SVD64 (avg+SVD r=64)",
+  "num_loops": null,
+  "ko_ppl": {
+    "nll": 11.395121714373625,
+    "ppl": 88887.04757994068,
+    "tokens": 32704
+  },
+  "en_ppl": {
+    "nll": 10.73233874296722,
+    "ppl": 45813.71332981144,
+    "tokens": 32704
+  },
+  "kmmlu": {
+    "acc": 0.2425,
+    "correct": 194,
+    "total": 800,
+    "by_group": {
+      "Biology": 0.2875,
+      "Chemistry": 0.2,
+      "Computer-Science": 0.05,
+      "Math": 0.2625,
+      "Political-Science-and-Sociology": 0.2375,
+      "Psychology": 0.2625,
+      "Education": 0.2625,
+      "Law": 0.3125,
+      "Economics": 0.3,
+      "Korean-History": 0.25
+    }
+  },
+  "kobest": {
+    "avg": 0.44160000000000005,
+    "tasks": {
+      "boolq": {
+        "acc": 0.492,
+        "correct": 123,
+        "total": 250
+      },
+      "copa": {
+        "acc": 0.456,
+        "correct": 114,
+        "total": 250
+      },
+      "hellaswag": {
+        "acc": 0.232,
+        "correct": 58,
+        "total": 250
+      },
+      "sentineg": {
+        "acc": 0.516,
+        "correct": 129,
+        "total": 250
+      },
+      "wic": {
+        "acc": 0.512,
+        "correct": 128,
+        "total": 250
+      }
+    }
+  },
+  "haerae": {
+    "acc": 0.20833333333333334,
+    "correct": 125,
+    "total": 600,
+    "by_group": {
+      "history": 0.23,
+      "loan_words": 0.23,
+      "general_knowledge": 0.18,
+      "standard_nomenclature": 0.21,
+      "rare_words": 0.16,
+      "reading_comprehension": 0.24
+    }
+  },
+  "arc_easy": {
+    "acc": 0.28,
+    "correct": 112,
+    "total": 400
+  },
+  "mean_acc": 0.29310833333333336,
+  "efficiency": {
+    "total_params": 410334208,
+    "non_embed_params": 297088000,
+    "weight_mb": 782.650390625,
+    "prefill_tok_s": 4816.004425495155,
+    "decode_tok_s": 135.36563943851175,
+    "peak_gpu_mb": 2399.1998977661133
+  },
+  "elapsed_sec": 298.7316951751709,
+  "qualitative_generations": [
+    {
+      "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+      "output": "coresNN�������OSOSOSOSUSOSUSOSUSOSUSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOSOS�OSOS��OSOS�"
+    },
+    {
+      "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+      "output": "구구구구구구구단구구구구구트트구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구구망망단망단망단망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망망"
+    },
+    {
+      "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+      "output": ")풀이)가풀이)가)가이므로이므로이므로이므로이므로이므로가이므로이므로이므로가이므로가가이므로가이므로가이므로가이므로가이므로가이므로이므로가이므로가이므로가이므로이므로이므로가이므로가이므로이므로이므로이므로이므로가이므로이므로가이므로이므로이므로이므로이므로가이므로이므로이므로이므로이므로이므로가가가가이므로이므로이므로가이므로이므로가이므로이므로이므로이므로가이므로이므로이므로이므로이므로이므로가가이므로이므로이므로이므로이므로"
+    }
+  ],
+  "slug": "zeroshot_relaxed_svd64"
+}

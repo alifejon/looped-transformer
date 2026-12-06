@@ -1,0 +1,829 @@
+{
+  "baseline": {
+    "ko_ppl": 7.002972553879958,
+    "ko_nll": 1.9463347094710637,
+    "en_ppl": 46.43227775021676,
+    "en_nll": 3.837994858554509,
+    "kmmlu_100_acc": 0.27
+  },
+  "h2_h3_topology_init": [
+    {
+      "topology": "FullCycle-12x2 (12u, 50%comp)",
+      "init_mode": "average",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 549505.5216545312,
+      "ko_nll": 13.216774101282208,
+      "en_ppl": 185165.35421591107,
+      "en_nll": 12.129004511425718,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "FullCycle-12x2 (12u, 50%comp)",
+      "init_mode": "first",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 440543.9629674078,
+      "ko_nll": 12.995765521801614,
+      "en_ppl": 355846.33492406923,
+      "en_nll": 12.782254273177593,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "FullCycle-12x2 (12u, 50%comp)",
+      "init_mode": "last",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 890946.4105706388,
+      "ko_nll": 13.700039559381116,
+      "en_ppl": 666540.7311676022,
+      "en_nll": 13.409856528763047,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "BlockRepeat-12x2 (12u, 50%comp)",
+      "init_mode": "average",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 592619.036993084,
+      "ko_nll": 13.292307038129893,
+      "en_ppl": 746148.3770802311,
+      "en_nll": 13.522679756298924,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "BlockRepeat-12x2 (12u, 50%comp)",
+      "init_mode": "first",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 1201436.3706067316,
+      "ko_nll": 13.999028374459801,
+      "en_ppl": 317319.5942794698,
+      "en_nll": 12.667664728830317,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "BlockRepeat-12x2 (12u, 50%comp)",
+      "init_mode": "last",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 633459.6204202776,
+      "ko_nll": 13.358951536254486,
+      "en_ppl": 749894.9294602965,
+      "en_nll": 13.527688381645467,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Sym P3+C6x3+D3 (12u, 50%comp)",
+      "init_mode": "average",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 36838.0811294631,
+      "ko_nll": 10.514287402407453,
+      "en_ppl": 14655.073641774887,
+      "en_nll": 9.592541878159654,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Sym P3+C6x3+D3 (12u, 50%comp)",
+      "init_mode": "first",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 5620.625261177157,
+      "ko_nll": 8.634198193136415,
+      "en_ppl": 3742.154943431004,
+      "en_nll": 8.227416912559116,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Sym P3+C6x3+D3 (12u, 50%comp)",
+      "init_mode": "middle",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 18575.03805068988,
+      "ko_nll": 9.829573918073223,
+      "en_ppl": 93047.90192099192,
+      "en_nll": 11.440869713949365,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Sym P3+C6x3+D3 (12u, 50%comp)",
+      "init_mode": "last",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 2790.5792596290257,
+      "ko_nll": 7.9340044732040935,
+      "en_ppl": 7572.242416418879,
+      "en_nll": 8.932244526663405,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P5+C6x3+D1 (12u, 50%comp)",
+      "init_mode": "average",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 17343.14429331354,
+      "ko_nll": 9.760952565690232,
+      "en_ppl": 27560.74315171161,
+      "en_nll": 10.224147689630218,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P5+C6x3+D1 (12u, 50%comp)",
+      "init_mode": "first",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 18013.26659603763,
+      "ko_nll": 9.798863798515981,
+      "en_ppl": 34297.24436936413,
+      "en_nll": 10.44282029084108,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P5+C6x3+D1 (12u, 50%comp)",
+      "init_mode": "middle",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 551.627137403924,
+      "ko_nll": 6.312872342323059,
+      "en_ppl": 2151.2848780209365,
+      "en_nll": 7.673820560303531,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P5+C6x3+D1 (12u, 50%comp)",
+      "init_mode": "last",
+      "unique_layers": 12,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "ko_ppl": 15339.82461265717,
+      "ko_nll": 9.638207641521934,
+      "en_ppl": 25643.215536216943,
+      "en_nll": 10.152034314100211,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Sym P2+C10x2+D2 (14u, 42%comp)",
+      "init_mode": "average",
+      "unique_layers": 14,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "ko_ppl": 15068.56801814561,
+      "ko_nll": 9.620366265084801,
+      "en_ppl": 13582.520321670681,
+      "en_nll": 9.516538974590263,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Sym P2+C10x2+D2 (14u, 42%comp)",
+      "init_mode": "first",
+      "unique_layers": 14,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "ko_ppl": 5351.465717492215,
+      "ko_nll": 8.585125768254647,
+      "en_ppl": 7113.599386136613,
+      "en_nll": 8.869763637475538,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Sym P2+C10x2+D2 (14u, 42%comp)",
+      "init_mode": "last",
+      "unique_layers": 14,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "ko_ppl": 266.65904685367593,
+      "ko_nll": 5.585970864292849,
+      "en_ppl": 2145.883452628392,
+      "en_nll": 7.671306612595809,
+      "kmmlu_100_acc": 0.13
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (14u, 42%comp)",
+      "init_mode": "average",
+      "unique_layers": 14,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "ko_ppl": 11587.286515675885,
+      "ko_nll": 9.357663786030251,
+      "en_ppl": 20294.516985982304,
+      "en_nll": 9.918106029333822,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (14u, 42%comp)",
+      "init_mode": "first",
+      "unique_layers": 14,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "ko_ppl": 7410.341404485286,
+      "ko_nll": 8.910631790708578,
+      "en_ppl": 19507.848081480937,
+      "en_nll": 9.878572129301206,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (14u, 42%comp)",
+      "init_mode": "last",
+      "unique_layers": 14,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "ko_ppl": 496.72045401510223,
+      "ko_nll": 6.208027401082436,
+      "en_ppl": 3757.73059242175,
+      "en_nll": 8.231570488319472,
+      "kmmlu_100_acc": 0.13
+    },
+    {
+      "topology": "PCC-Diag P7+C8x2+D1 (16u, 33%comp)",
+      "init_mode": "average",
+      "unique_layers": 16,
+      "total_params": 415319040,
+      "non_embed_params": 302072832,
+      "ko_ppl": 2447.5412925538258,
+      "ko_nll": 7.8028392455815805,
+      "en_ppl": 5113.347042790436,
+      "en_nll": 8.539609467368924,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P7+C8x2+D1 (16u, 33%comp)",
+      "init_mode": "first",
+      "unique_layers": 16,
+      "total_params": 415319040,
+      "non_embed_params": 302072832,
+      "ko_ppl": 4114.502757864221,
+      "ko_nll": 8.322273269324853,
+      "en_ppl": 13663.274651767279,
+      "en_nll": 9.522466830000408,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P7+C8x2+D1 (16u, 33%comp)",
+      "init_mode": "last",
+      "unique_layers": 16,
+      "total_params": 415319040,
+      "non_embed_params": 302072832,
+      "ko_ppl": 151.279657726385,
+      "ko_nll": 5.019130161830357,
+      "en_ppl": 964.5054425205017,
+      "en_nll": 6.871615475171233,
+      "kmmlu_100_acc": 0.26
+    },
+    {
+      "topology": "PCC-AdjRep P2+Adj10x2+D2 (14u, 42%)",
+      "init_mode": "average",
+      "unique_layers": 14,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "ko_ppl": 983404.8907885517,
+      "ko_nll": 13.798776207293706,
+      "en_ppl": 767873.8128720642,
+      "en_nll": 13.551380692473908,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-AdjRep P2+Adj10x2+D2 (14u, 42%)",
+      "init_mode": "first",
+      "unique_layers": 14,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "ko_ppl": 510063.17534295085,
+      "ko_nll": 13.142289870250327,
+      "en_ppl": 292737.5501316761,
+      "en_nll": 12.587031753251386,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-AdjRep P2+Adj10x2+D2 (14u, 42%)",
+      "init_mode": "last",
+      "unique_layers": 14,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "ko_ppl": 3043.3547502261817,
+      "ko_nll": 8.020715722210332,
+      "en_ppl": 6552.750589489884,
+      "en_nll": 8.787640177806995,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-AdjDiag P3+Adj10x2+D1 (14u, 42%)",
+      "init_mode": "average",
+      "unique_layers": 14,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "ko_ppl": 104327.00344557768,
+      "ko_nll": 11.555285509162998,
+      "en_ppl": 84629.40706549861,
+      "en_nll": 11.346037086442026,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-AdjDiag P3+Adj10x2+D1 (14u, 42%)",
+      "init_mode": "first",
+      "unique_layers": 14,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "ko_ppl": 5175.328621017773,
+      "ko_nll": 8.551658117763372,
+      "en_ppl": 5593.998659284752,
+      "en_nll": 8.62944963409165,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-AdjDiag P3+Adj10x2+D1 (14u, 42%)",
+      "init_mode": "last",
+      "unique_layers": 14,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "ko_ppl": 495240.85465762694,
+      "ko_nll": 13.112799498277479,
+      "en_ppl": 215985.51596488743,
+      "en_nll": 12.282966628699853,
+      "kmmlu_100_acc": null
+    }
+  ],
+  "h4_norms": [
+    {
+      "topology": "PCC-Diag P5+C6x3+D1 (first)",
+      "separate_norms": true,
+      "ko_ppl": 18013.26659603763,
+      "ko_nll": 9.798863798515981,
+      "en_ppl": 34297.24436936413,
+      "en_nll": 10.44282029084108,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P5+C6x3+D1 (first)",
+      "separate_norms": false,
+      "ko_ppl": 10028.907735683704,
+      "ko_nll": 9.213226975293543,
+      "en_ppl": 51591.60230503923,
+      "en_nll": 10.851114192198711,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (first)",
+      "separate_norms": true,
+      "ko_ppl": 7410.341404485286,
+      "ko_nll": 8.910631790708578,
+      "en_ppl": 19507.848081480937,
+      "en_nll": 9.878572129301206,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (first)",
+      "separate_norms": false,
+      "ko_ppl": 4247.128607810002,
+      "ko_nll": 8.353998411891512,
+      "en_ppl": 21659.205290985774,
+      "en_nll": 9.983185829715019,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P7+C8x2+D1 (first)",
+      "separate_norms": true,
+      "ko_ppl": 4114.502757864221,
+      "ko_nll": 8.322273269324853,
+      "en_ppl": 13663.274651767279,
+      "en_nll": 9.522466830000408,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P7+C8x2+D1 (first)",
+      "separate_norms": false,
+      "ko_ppl": 1720.0582826952882,
+      "ko_nll": 7.450113454521364,
+      "en_ppl": 8287.639770172991,
+      "en_nll": 9.022520499531147,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-AdjDiag P3+Adj10x2+D1 (first)",
+      "separate_norms": true,
+      "ko_ppl": 5175.328621017773,
+      "ko_nll": 8.551658117763372,
+      "en_ppl": 5593.998659284752,
+      "en_nll": 8.62944963409165,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-AdjDiag P3+Adj10x2+D1 (first)",
+      "separate_norms": false,
+      "ko_ppl": 2519.2551195644915,
+      "ko_nll": 7.831718549336473,
+      "en_ppl": 4306.681563818949,
+      "en_nll": 8.367922947753588,
+      "kmmlu_100_acc": null
+    }
+  ],
+  "h5_svd_lora": [
+    {
+      "topology": "PCC-Diag P5+C6x3+D1 (12u, init=first)",
+      "rank": 0,
+      "total_params": 339813376,
+      "non_embed_params": 226567168,
+      "layer_param_ratio": 0.5001107554880474,
+      "lora_params": 0,
+      "ko_ppl": 18013.26659603763,
+      "ko_nll": 9.798863798515981,
+      "en_ppl": 34297.24436936413,
+      "en_nll": 10.44282029084108,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P5+C6x3+D1 (12u, init=first)",
+      "rank": 32,
+      "total_params": 354558976,
+      "non_embed_params": 241312768,
+      "layer_param_ratio": 0.5326593070775018,
+      "lora_params": 14745600,
+      "ko_ppl": 191998.6974175593,
+      "ko_nll": 12.16524386670336,
+      "en_ppl": 170566.50767503487,
+      "en_nll": 12.046880573986872,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P5+C6x3+D1 (12u, init=first)",
+      "rank": 64,
+      "total_params": 369304576,
+      "non_embed_params": 256058368,
+      "layer_param_ratio": 0.565207858666956,
+      "lora_params": 29491200,
+      "ko_ppl": 813033.760300131,
+      "ko_nll": 13.608527913252201,
+      "en_ppl": 232444.39046182358,
+      "en_nll": 12.356406294591896,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P5+C6x3+D1 (12u, init=first)",
+      "rank": 128,
+      "total_params": 398795776,
+      "non_embed_params": 285549568,
+      "layer_param_ratio": 0.6303049618458645,
+      "lora_params": 58982400,
+      "ko_ppl": 494611.86816889123,
+      "ko_nll": 13.11152862927063,
+      "en_ppl": 186781.15635571568,
+      "en_nll": 12.137692923648483,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P5+C6x3+D1 (12u, init=first)",
+      "rank": 256,
+      "total_params": 457778176,
+      "non_embed_params": 344531968,
+      "layer_param_ratio": 0.7604991682036816,
+      "lora_params": 117964800,
+      "ko_ppl": 227640.76412361077,
+      "ko_nll": 12.335524069430855,
+      "en_ppl": 180734.0756859562,
+      "en_nll": 12.104782034817351,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (14u, init=first)",
+      "rank": 0,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "layer_param_ratio": 0.5834440888213808,
+      "lora_params": 0,
+      "ko_ppl": 7410.341404485286,
+      "ko_nll": 8.910631790708578,
+      "en_ppl": 19507.848081480937,
+      "en_nll": 9.878572129301206,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (14u, init=first)",
+      "rank": 32,
+      "total_params": 393950208,
+      "non_embed_params": 280704000,
+      "layer_param_ratio": 0.6196091461429967,
+      "lora_params": 16384000,
+      "ko_ppl": 178933.42424678785,
+      "ko_nll": 12.094769084056995,
+      "en_ppl": 79666.90188408621,
+      "en_nll": 11.28560949476109,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (14u, init=first)",
+      "rank": 64,
+      "total_params": 410334208,
+      "non_embed_params": 297088000,
+      "layer_param_ratio": 0.6557742034646125,
+      "lora_params": 32768000,
+      "ko_ppl": 196266.23383729535,
+      "ko_nll": 12.187227352413569,
+      "en_ppl": 58030.72341372109,
+      "en_nll": 10.96872786330928,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (14u, init=first)",
+      "rank": 128,
+      "total_params": 443102208,
+      "non_embed_params": 329856000,
+      "layer_param_ratio": 0.7281043181078442,
+      "lora_params": 65536000,
+      "ko_ppl": 134108.11481376982,
+      "ko_nll": 11.806401580591569,
+      "en_ppl": 28067.43343014105,
+      "en_nll": 10.242365230552837,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (14u, init=first)",
+      "rank": 256,
+      "total_params": 508638208,
+      "non_embed_params": 395392000,
+      "layer_param_ratio": 0.8727645473943076,
+      "lora_params": 131072000,
+      "ko_ppl": 140499.78706333996,
+      "ko_nll": 11.852961252191372,
+      "en_ppl": 113098.36915664276,
+      "en_nll": 11.636013242518754,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (14u, init=avg)",
+      "rank": 0,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "layer_param_ratio": 0.5834440888213808,
+      "lora_params": 0,
+      "ko_ppl": 11587.286515675885,
+      "ko_nll": 9.357663786030251,
+      "en_ppl": 20294.516985982304,
+      "en_nll": 9.918106029333822,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (14u, init=avg)",
+      "rank": 32,
+      "total_params": 393950208,
+      "non_embed_params": 280704000,
+      "layer_param_ratio": 0.6196091461429967,
+      "lora_params": 16384000,
+      "ko_ppl": 15175.335958486257,
+      "ko_nll": 9.627426754627365,
+      "en_ppl": 13565.023402613975,
+      "en_nll": 9.515249950311889,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (14u, init=avg)",
+      "rank": 64,
+      "total_params": 410334208,
+      "non_embed_params": 297088000,
+      "layer_param_ratio": 0.6557742034646125,
+      "lora_params": 32768000,
+      "ko_ppl": 16553.264093178575,
+      "ko_nll": 9.714338587532616,
+      "en_ppl": 18144.35765591375,
+      "en_nll": 9.806114918409573,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (14u, init=avg)",
+      "rank": 128,
+      "total_params": 443102208,
+      "non_embed_params": 329856000,
+      "layer_param_ratio": 0.7281043181078442,
+      "lora_params": 65536000,
+      "ko_ppl": 14598.090038376527,
+      "ko_nll": 9.58864597984956,
+      "en_ppl": 44694.93946330122,
+      "en_nll": 10.707615563080969,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-Diag P3+C10x2+D1 (14u, init=avg)",
+      "rank": 256,
+      "total_params": 508638208,
+      "non_embed_params": 395392000,
+      "layer_param_ratio": 0.8727645473943076,
+      "lora_params": 131072000,
+      "ko_ppl": 3343.0547628259283,
+      "ko_nll": 8.114640267627813,
+      "en_ppl": 11741.45081391272,
+      "en_nll": 9.370880664444716,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-AdjDiag P3+Adj10x2+D1 (14u, first)",
+      "rank": 0,
+      "total_params": 377566208,
+      "non_embed_params": 264320000,
+      "layer_param_ratio": 0.5834440888213808,
+      "lora_params": 0,
+      "ko_ppl": 5175.328621017773,
+      "ko_nll": 8.551658117763372,
+      "en_ppl": 5593.998659284752,
+      "en_nll": 8.62944963409165,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-AdjDiag P3+Adj10x2+D1 (14u, first)",
+      "rank": 32,
+      "total_params": 393950208,
+      "non_embed_params": 280704000,
+      "layer_param_ratio": 0.6196091461429967,
+      "lora_params": 16384000,
+      "ko_ppl": 193781.4648432453,
+      "ko_nll": 12.174486333221216,
+      "en_ppl": 65385.706558242586,
+      "en_nll": 11.088058959403538,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-AdjDiag P3+Adj10x2+D1 (14u, first)",
+      "rank": 64,
+      "total_params": 410334208,
+      "non_embed_params": 297088000,
+      "layer_param_ratio": 0.6557742034646125,
+      "lora_params": 32768000,
+      "ko_ppl": 159662.25067166876,
+      "ko_nll": 11.980815929753751,
+      "en_ppl": 61120.08909176607,
+      "en_nll": 11.02059588149258,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-AdjDiag P3+Adj10x2+D1 (14u, first)",
+      "rank": 128,
+      "total_params": 443102208,
+      "non_embed_params": 329856000,
+      "layer_param_ratio": 0.7281043181078442,
+      "lora_params": 65536000,
+      "ko_ppl": 90655.49537733727,
+      "ko_nll": 11.414821836268754,
+      "en_ppl": 97181.65675685176,
+      "en_nll": 11.484337256146038,
+      "kmmlu_100_acc": null
+    },
+    {
+      "topology": "PCC-AdjDiag P3+Adj10x2+D1 (14u, first)",
+      "rank": 256,
+      "total_params": 508638208,
+      "non_embed_params": 395392000,
+      "layer_param_ratio": 0.8727645473943076,
+      "lora_params": 131072000,
+      "ko_ppl": 12110.892884074368,
+      "ko_nll": 9.401860564966569,
+      "en_ppl": 22357.30037229193,
+      "en_nll": 10.014908185288242,
+      "kmmlu_100_acc": null
+    }
+  ],
+  "h6_ttc_naive": [
+    {
+      "split": "Full24 Naive (P10+C4xk+D10)",
+      "mode": "naive",
+      "k": 1,
+      "eff_depth": 24,
+      "loop_hidden_norms": [
+        9.216331481933594
+      ],
+      "ko_ppl": 7.002972553879958,
+      "en_ppl": 46.43227775021676
+    },
+    {
+      "split": "Full24 Naive (P10+C4xk+D10)",
+      "mode": "naive",
+      "k": 2,
+      "eff_depth": 28,
+      "loop_hidden_norms": [
+        9.216331481933594,
+        10.95279312133789
+      ],
+      "ko_ppl": 7.65620971645869,
+      "en_ppl": 51.821262015540675
+    },
+    {
+      "split": "Full24 Naive (P10+C4xk+D10)",
+      "mode": "naive",
+      "k": 3,
+      "eff_depth": 32,
+      "loop_hidden_norms": [
+        9.216331481933594,
+        10.95279312133789,
+        12.689289093017578
+      ],
+      "ko_ppl": 9.128259108241188,
+      "en_ppl": 64.17421568427764
+    },
+    {
+      "split": "Full24 Naive (P10+C4xk+D10)",
+      "mode": "naive",
+      "k": 4,
+      "eff_depth": 36,
+      "loop_hidden_norms": [
+        9.216331481933594,
+        10.95279312133789,
+        12.689289093017578,
+        14.41688060760498
+      ],
+      "ko_ppl": 11.737095956603975,
+      "en_ppl": 85.0222763442898
+    },
+    {
+      "split": "Full24 Naive (P6+C12xk+D6)",
+      "mode": "naive",
+      "k": 1,
+      "eff_depth": 24,
+      "loop_hidden_norms": [
+        15.626646041870117
+      ],
+      "ko_ppl": 7.002972553879958,
+      "en_ppl": 46.43227775021676
+    },
+    {
+      "split": "Full24 Naive (P6+C12xk+D6)",
+      "mode": "naive",
+      "k": 2,
+      "eff_depth": 36,
+      "loop_hidden_norms": [
+        15.626646041870117,
+        21.8391170501709
+      ],
+      "ko_ppl": 9.354774590104926,
+      "en_ppl": 60.693868809965466
+    },
+    {
+      "split": "Full24 Naive (P6+C12xk+D6)",
+      "mode": "naive",
+      "k": 3,
+      "eff_depth": 48,
+      "loop_hidden_norms": [
+        15.626646041870117,
+        21.8391170501709,
+        27.724632263183594
+      ],
+      "ko_ppl": 15.447234379571501,
+      "en_ppl": 96.6058188912673
+    },
+    {
+      "split": "Full24 Naive (P6+C12xk+D6)",
+      "mode": "naive",
+      "k": 4,
+      "eff_depth": 60,
+      "loop_hidden_norms": [
+        15.626646041870117,
+        21.8391170501709,
+        27.724632263183594,
+        33.54712677001953
+      ],
+      "ko_ppl": 26.566092743745024,
+      "en_ppl": 153.6391475180272
+    },
+    {
+      "split": "Full24 Gated-TTC (P10+C4xk+D10, a=0.05)",
+      "mode": "gated_init",
+      "k": 1,
+      "eff_depth": 24,
+      "ko_ppl": 7.002972553879958,
+      "en_ppl": 46.43227775021676
+    },
+    {
+      "split": "Full24 Gated-TTC (P10+C4xk+D10, a=0.05)",
+      "mode": "gated_init",
+      "k": 2,
+      "eff_depth": 28,
+      "ko_ppl": 7.001096083433681,
+      "en_ppl": 46.45865642690645
+    },
+    {
+      "split": "Full24 Gated-TTC (P10+C4xk+D10, a=0.05)",
+      "mode": "gated_init",
+      "k": 3,
+      "eff_depth": 32,
+      "ko_ppl": 7.0008485640400755,
+      "en_ppl": 46.484559639546255
+    },
+    {
+      "split": "Full24 Gated-TTC (P10+C4xk+D10, a=0.05)",
+      "mode": "gated_init",
+      "k": 4,
+      "eff_depth": 36,
+      "ko_ppl": 7.012121793947675,
+      "en_ppl": 46.525017868844145
+    }
+  ]
+}

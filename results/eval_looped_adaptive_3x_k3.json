@@ -1,0 +1,127 @@
+{
+  "label": "Looped-Adaptive-3x (12u, k=3, depth=24)",
+  "num_loops": 3,
+  "ko_ppl": {
+    "nll": 2.2288968185156057,
+    "ppl": 9.289612296349114,
+    "tokens": 32704
+  },
+  "en_ppl": {
+    "nll": 4.600535831339439,
+    "ppl": 99.5376367403194,
+    "tokens": 32704
+  },
+  "kmmlu": {
+    "acc": 0.3025,
+    "correct": 242,
+    "total": 800,
+    "by_group": {
+      "Biology": 0.2875,
+      "Chemistry": 0.4,
+      "Computer-Science": 0.35,
+      "Math": 0.3,
+      "Political-Science-and-Sociology": 0.2875,
+      "Psychology": 0.2875,
+      "Education": 0.2375,
+      "Law": 0.3,
+      "Economics": 0.2875,
+      "Korean-History": 0.2875
+    }
+  },
+  "kobest": {
+    "avg": 0.5576000000000001,
+    "tasks": {
+      "boolq": {
+        "acc": 0.5,
+        "correct": 125,
+        "total": 250
+      },
+      "copa": {
+        "acc": 0.54,
+        "correct": 135,
+        "total": 250
+      },
+      "hellaswag": {
+        "acc": 0.388,
+        "correct": 97,
+        "total": 250
+      },
+      "sentineg": {
+        "acc": 0.804,
+        "correct": 201,
+        "total": 250
+      },
+      "wic": {
+        "acc": 0.556,
+        "correct": 139,
+        "total": 250
+      }
+    }
+  },
+  "haerae": {
+    "acc": 0.21833333333333332,
+    "correct": 131,
+    "total": 600,
+    "by_group": {
+      "history": 0.11,
+      "loan_words": 0.26,
+      "general_knowledge": 0.3,
+      "standard_nomenclature": 0.18,
+      "rare_words": 0.29,
+      "reading_comprehension": 0.17
+    }
+  },
+  "arc_easy": {
+    "acc": 0.345,
+    "correct": 138,
+    "total": 400
+  },
+  "mean_acc": 0.35585833333333333,
+  "efficiency": {
+    "total_params": 369304576,
+    "non_embed_params": 256058368,
+    "weight_mb": 704.392578125,
+    "prefill_tok_s": 5030.829931360599,
+    "decode_tok_s": 139.70537799096468,
+    "peak_gpu_mb": 2505.3971557617188
+  },
+  "elapsed_sec": 294.25603199005127,
+  "qualitative_generations": [
+    {
+      "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+      "output": " 대한민국의 한글은 19세기 10월 1일에 조선시대에 조선국왕이 조선국왕에게 조선국왕의 한글을 창제한 것으로 알려져 있습니다. 조선국왕은 조선국왕의 왕으로, 조선국왕의 한글을 조선국왕의 조선국왕에게 조선국왕의 한글을 창정한 것으로 알려져 있습니다. 조선국왕은 조선국왕의 조선국왕의 한글을 조선국왕의 조선국왕의 조선"
+    },
+    {
+      "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+      "output": " 트랜스포머(Transformer) 모델은 인공지능의 다양한 기능을 구현하는 데 중요한 역할을 합니다. 이 모델은 인공지능의 언어, 언어 패턴, 언어 구조 등을 이해하고, 인공지능의 언어 구조를 분석하는 데 사용됩니다. 트랜스포머는 인공지능의 언어 구조를 분석하고, 인공지능의 언어 패턴을 분석하며, 인공지능의 언어 구조를 분석하는 데 사용됩니다. 트랜스포머는 인공지능의 언어 구조를 분석하고, 인공지능의 언어 패턴을 분석하며, 인공지능"
+    },
+    {
+      "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+      "output": " 철수는 12개의 사과를 가지고 있었습니다. 영희에게 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 12개의 사과를 가져줘, 철수는 "
+    }
+  ],
+  "train_meta": {
+    "run_name": "looped_adaptive_3x",
+    "steps": 600,
+    "tokens_trained": 614400,
+    "peak_lr": 2.5e-05,
+    "kl_weight": 0.75,
+    "temp": 1.0,
+    "multi_loop_weights": {
+      "1": 0.1,
+      "2": 0.2,
+      "3": 0.7
+    },
+    "params": {
+      "total": 369304576,
+      "embed": 113246208,
+      "unique_layers": 226516992,
+      "step_norms": 49152,
+      "lora": 29491200,
+      "gates": 0,
+      "non_embed": 256058368
+    },
+    "elapsed_sec": 806.5622107982635
+  },
+  "slug": "looped_adaptive_3x_k3"
+}

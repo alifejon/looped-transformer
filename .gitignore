@@ -1,0 +1,11 @@
+# Model checkpoints and large binary artifacts
+checkpoints/
+hf_upload/
+results/*.npy
+
+# Python / macOS caches
+__pycache__/
+*.py[cod]
+.DS_Store
+*.egg-info/
+.venv/

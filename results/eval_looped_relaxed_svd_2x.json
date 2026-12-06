@@ -1,0 +1,123 @@
+{
+  "label": "Looped-Relaxed-SVD-2x (14u, avg+SVDLoRA64)",
+  "num_loops": null,
+  "ko_ppl": {
+    "nll": 2.3501313987776724,
+    "ppl": 10.486947606296598,
+    "tokens": 32704
+  },
+  "en_ppl": {
+    "nll": 4.6973943840967465,
+    "ppl": 109.66106525566576,
+    "tokens": 32704
+  },
+  "kmmlu": {
+    "acc": 0.205,
+    "correct": 164,
+    "total": 800,
+    "by_group": {
+      "Biology": 0.1375,
+      "Chemistry": 0.075,
+      "Computer-Science": 0.25,
+      "Math": 0.275,
+      "Political-Science-and-Sociology": 0.225,
+      "Psychology": 0.225,
+      "Education": 0.225,
+      "Law": 0.1625,
+      "Economics": 0.2625,
+      "Korean-History": 0.2125
+    }
+  },
+  "kobest": {
+    "avg": 0.4888,
+    "tasks": {
+      "boolq": {
+        "acc": 0.492,
+        "correct": 123,
+        "total": 250
+      },
+      "copa": {
+        "acc": 0.532,
+        "correct": 133,
+        "total": 250
+      },
+      "hellaswag": {
+        "acc": 0.392,
+        "correct": 98,
+        "total": 250
+      },
+      "sentineg": {
+        "acc": 0.516,
+        "correct": 129,
+        "total": 250
+      },
+      "wic": {
+        "acc": 0.512,
+        "correct": 128,
+        "total": 250
+      }
+    }
+  },
+  "haerae": {
+    "acc": 0.185,
+    "correct": 111,
+    "total": 600,
+    "by_group": {
+      "history": 0.1,
+      "loan_words": 0.18,
+      "general_knowledge": 0.15,
+      "standard_nomenclature": 0.23,
+      "rare_words": 0.26,
+      "reading_comprehension": 0.19
+    }
+  },
+  "arc_easy": {
+    "acc": 0.3425,
+    "correct": 137,
+    "total": 400
+  },
+  "mean_acc": 0.305325,
+  "efficiency": {
+    "total_params": 410334208,
+    "non_embed_params": 297088000,
+    "weight_mb": 782.650390625,
+    "prefill_tok_s": 4959.744456941121,
+    "decode_tok_s": 135.4391296338729,
+    "peak_gpu_mb": 2613.1549758911133
+  },
+  "elapsed_sec": 303.5481719970703,
+  "qualitative_generations": [
+    {
+      "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+      "output": " 대한민국의 한글을 창제한 왕은 19세기 말부터 20세기 중반까지 한글을 창제한 왕으로 여겨졌습니다. 그는 19세기 말부터 20세기 중반까지 한글을 창제한 왕으로 여겨졌습니다. 그는 19세기 말 이후 20세기 중반까지 한글을 창제한 왕으로 여겨졌습니다. 그는 19세기 말 이후 20세기 중반까지 한글을 창제한 왕으로 여겨졌습니다. 그는 19세기 말 이후 20세기 중반"
+    },
+    {
+      "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+      "output": " 트랜스포머는 일반적으로 트랜스포머의 핵심 구성 요소로, 모델의 성능과 효율성을 향상시키는 데 중요한 역할을 합니다. 트랜스포머는 모델의 성능과 효율성을 향상시키는 데 중요한 역할을 합니다. 또한, 트랜스포머는 모델의 성능과 효율성을 향상시키는 데 중요한 역할을 합니다. 트랜스포머는 모델의 성능과 효율성을 향상시키는 데 중요한 역할을 합니다."
+    },
+    {
+      "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+      "output": " 철수는 사과 12개를 가지고 있습니다. 사과 12개는 12개의 사과를 가지고 있습니다. 사과 12개는 12개의 사과를 가지고 있습니다. 사과 12개는 12개의 사과를 가지고 있습니다. 사과 12개는 12개의 사과를 가지고 있습니다. 사과 12개는 12개의 사과를 가지고 있습니다. 사과 12개는 12개의 사과를 가지고 있습니다. 사과 12개는 12개의 사과"
+    }
+  ],
+  "train_meta": {
+    "run_name": "looped_relaxed_svd_2x",
+    "steps": 600,
+    "tokens_trained": 614400,
+    "peak_lr": 2.5e-05,
+    "kl_weight": 0.75,
+    "temp": 1.0,
+    "multi_loop_weights": null,
+    "params": {
+      "total": 410334208,
+      "embed": 113246208,
+      "unique_layers": 264269824,
+      "step_norms": 49152,
+      "lora": 32768000,
+      "gates": 0,
+      "non_embed": 297088000
+    },
+    "elapsed_sec": 606.4378931522369
+  },
+  "slug": "looped_relaxed_svd_2x"
+}

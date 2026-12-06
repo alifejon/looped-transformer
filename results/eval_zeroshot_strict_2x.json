@@ -1,0 +1,104 @@
+{
+  "label": "ZeroShot-Strict-2x (P2+C10x2+D2, last)",
+  "num_loops": null,
+  "ko_ppl": {
+    "nll": 5.5267927016764,
+    "ppl": 251.33650576727553,
+    "tokens": 32704
+  },
+  "en_ppl": {
+    "nll": 8.32900454526778,
+    "ppl": 4142.292035013941,
+    "tokens": 32704
+  },
+  "kmmlu": {
+    "acc": 0.205,
+    "correct": 164,
+    "total": 800,
+    "by_group": {
+      "Biology": 0.2375,
+      "Chemistry": 0.15,
+      "Computer-Science": 0.1375,
+      "Math": 0.2875,
+      "Political-Science-and-Sociology": 0.2,
+      "Psychology": 0.2,
+      "Education": 0.2625,
+      "Law": 0.1625,
+      "Economics": 0.2,
+      "Korean-History": 0.2125
+    }
+  },
+  "kobest": {
+    "avg": 0.46719999999999995,
+    "tasks": {
+      "boolq": {
+        "acc": 0.46,
+        "correct": 115,
+        "total": 250
+      },
+      "copa": {
+        "acc": 0.496,
+        "correct": 124,
+        "total": 250
+      },
+      "hellaswag": {
+        "acc": 0.36,
+        "correct": 90,
+        "total": 250
+      },
+      "sentineg": {
+        "acc": 0.516,
+        "correct": 129,
+        "total": 250
+      },
+      "wic": {
+        "acc": 0.504,
+        "correct": 126,
+        "total": 250
+      }
+    }
+  },
+  "haerae": {
+    "acc": 0.16666666666666666,
+    "correct": 100,
+    "total": 600,
+    "by_group": {
+      "history": 0.11,
+      "loan_words": 0.15,
+      "general_knowledge": 0.14,
+      "standard_nomenclature": 0.14,
+      "rare_words": 0.27,
+      "reading_comprehension": 0.19
+    }
+  },
+  "arc_easy": {
+    "acc": 0.32,
+    "correct": 128,
+    "total": 400
+  },
+  "mean_acc": 0.2897166666666666,
+  "efficiency": {
+    "total_params": 377566208,
+    "non_embed_params": 264320000,
+    "weight_mb": 720.150390625,
+    "prefill_tok_s": 5502.771245393446,
+    "decode_tok_s": 179.31406748715764,
+    "peak_gpu_mb": 2298.1530532836914
+  },
+  "elapsed_sec": 330.7345643043518,
+  "qualitative_generations": [
+    {
+      "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+      "output": " 이 문제는 해결되지 않은 문제: 이나 같은 풀이의 예시된 문제\n\n\n\n\n문제 1)의 해결에 가까운 문제가 있음\n\n\n\n문제\n문제 1)의 예시가 해당될 가능성이 있는 문제인 3가지의 문제인 경우 3)의 표 3)의 표 2의 문제인 경우 3)의 표 2번의 문제인 경우 3 3 3 2 2 2 2 "
+    },
+    {
+      "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+      "output": " 10000인 10000에 가까운 10000에 가까운 10000에 가까운 10000에 가까운 10000에 가까운 10000에 가까운 10000인 10000 10000 10000 10000 10000 10000 10000 10000 10000 10000 10000 10000 10000 10000  10000 10000  10000 10000 100"
+    },
+    {
+      "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+      "output": " 사과 1번과 는이 있는�인, 이 두 가지 경우에, 이보다, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 경우의 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이 두 가지 경우에, 이의 이 경우의 이 두"
+    }
+  ],
+  "slug": "zeroshot_strict_2x"
+}

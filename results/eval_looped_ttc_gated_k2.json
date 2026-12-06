@@ -1,0 +1,107 @@
+{
+  "label": "Looped-TTC-Gated (k=2, depth=28)",
+  "num_loops": 2,
+  "ko_ppl": {
+    "nll": 1.494271190665706,
+    "ppl": 4.456087730773083,
+    "tokens": 32704
+  },
+  "en_ppl": {
+    "nll": 3.7307135176985233,
+    "ppl": 41.70885755746023,
+    "tokens": 32704
+  },
+  "kmmlu": {
+    "acc": 0.27,
+    "correct": 216,
+    "total": 800,
+    "by_group": {
+      "Biology": 0.2375,
+      "Chemistry": 0.2125,
+      "Computer-Science": 0.35,
+      "Math": 0.2375,
+      "Political-Science-and-Sociology": 0.3,
+      "Psychology": 0.275,
+      "Education": 0.325,
+      "Law": 0.2125,
+      "Economics": 0.2625,
+      "Korean-History": 0.2875
+    }
+  },
+  "kobest": {
+    "avg": 0.6504000000000001,
+    "tasks": {
+      "boolq": {
+        "acc": 0.52,
+        "correct": 130,
+        "total": 250
+      },
+      "copa": {
+        "acc": 0.696,
+        "correct": 174,
+        "total": 250
+      },
+      "hellaswag": {
+        "acc": 0.54,
+        "correct": 135,
+        "total": 250
+      },
+      "sentineg": {
+        "acc": 0.976,
+        "correct": 244,
+        "total": 250
+      },
+      "wic": {
+        "acc": 0.52,
+        "correct": 130,
+        "total": 250
+      }
+    }
+  },
+  "haerae": {
+    "acc": 0.535,
+    "correct": 321,
+    "total": 600,
+    "by_group": {
+      "history": 0.57,
+      "loan_words": 0.78,
+      "general_knowledge": 0.29,
+      "standard_nomenclature": 0.64,
+      "rare_words": 0.6,
+      "reading_comprehension": 0.33
+    }
+  },
+  "arc_easy": {
+    "acc": 0.6025,
+    "correct": 241,
+    "total": 400
+  },
+  "mean_acc": 0.514475,
+  "efficiency": {
+    "total_params": 576191488,
+    "non_embed_params": 462945280,
+    "weight_mb": 1099.009765625,
+    "prefill_tok_s": 4672.143863054501,
+    "decode_tok_s": 149.32414770788276,
+    "peak_gpu_mb": 2889.071403503418
+  },
+  "elapsed_sec": 382.0736870765686,
+  "train_meta": {
+    "run_name": "looped_ttc_gated",
+    "steps": 350,
+    "tokens_trained": 716800,
+    "peak_lr": 0.00015,
+    "trainable_params": 9861120,
+    "params": {
+      "total": 576191488,
+      "embed": 113246208,
+      "unique_layers": 453033984,
+      "step_norms": 73728,
+      "lora": 9830400,
+      "gates": 6144,
+      "non_embed": 462945280
+    },
+    "elapsed_sec": 556.9961771965027
+  },
+  "slug": "looped_ttc_gated_k2"
+}

@@ -1,0 +1,123 @@
+{
+  "label": "Looped-Relaxed-Zero-2x (14u, last+ZeroLoRA64)",
+  "num_loops": null,
+  "ko_ppl": {
+    "nll": 2.030909185540186,
+    "ppl": 7.621012123924788,
+    "tokens": 32704
+  },
+  "en_ppl": {
+    "nll": 4.26466020259372,
+    "ppl": 71.14074242613643,
+    "tokens": 32704
+  },
+  "kmmlu": {
+    "acc": 0.2425,
+    "correct": 194,
+    "total": 800,
+    "by_group": {
+      "Biology": 0.1625,
+      "Chemistry": 0.2125,
+      "Computer-Science": 0.3125,
+      "Math": 0.2,
+      "Political-Science-and-Sociology": 0.275,
+      "Psychology": 0.2125,
+      "Education": 0.2875,
+      "Law": 0.15,
+      "Economics": 0.2875,
+      "Korean-History": 0.325
+    }
+  },
+  "kobest": {
+    "avg": 0.5096,
+    "tasks": {
+      "boolq": {
+        "acc": 0.492,
+        "correct": 123,
+        "total": 250
+      },
+      "copa": {
+        "acc": 0.544,
+        "correct": 136,
+        "total": 250
+      },
+      "hellaswag": {
+        "acc": 0.432,
+        "correct": 108,
+        "total": 250
+      },
+      "sentineg": {
+        "acc": 0.568,
+        "correct": 142,
+        "total": 250
+      },
+      "wic": {
+        "acc": 0.512,
+        "correct": 128,
+        "total": 250
+      }
+    }
+  },
+  "haerae": {
+    "acc": 0.18666666666666668,
+    "correct": 112,
+    "total": 600,
+    "by_group": {
+      "history": 0.1,
+      "loan_words": 0.18,
+      "general_knowledge": 0.17,
+      "standard_nomenclature": 0.23,
+      "rare_words": 0.27,
+      "reading_comprehension": 0.17
+    }
+  },
+  "arc_easy": {
+    "acc": 0.385,
+    "correct": 154,
+    "total": 400
+  },
+  "mean_acc": 0.3309416666666667,
+  "efficiency": {
+    "total_params": 410334208,
+    "non_embed_params": 297088000,
+    "weight_mb": 782.650390625,
+    "prefill_tok_s": 4949.106670309915,
+    "decode_tok_s": 135.8708753518544,
+    "peak_gpu_mb": 2614.3112258911133
+  },
+  "elapsed_sec": 332.5136733055115,
+  "qualitative_generations": [
+    {
+      "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+      "output": " 대한민국의 한글을 창제한 왕은 조선의 5대 왕으로, 조선의 역사와 문화를 이해하는 데 중요한 역할을 했습니다. 그는 한글의 창제 왕으로, 한글의 과학적 원리를 단순화하여 한글의 창제를 용이하게 했습니다. 또한, 그는 한글의 역사와 문화를 이해하는 데 중요한 역할을 했습니다. 따라서, 대한민국의 한글을 창제한 왕은 한글의 역사와 문화를 이해하는 데 중요한 역할을 했습니다."
+    },
+    {
+      "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+      "output": " 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 설명해 주세요. 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 합니다. 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 하며, 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 합니다. 트랜스포머는 트랜스포머의 출력을 조절하는 중요한 역할을 하며, 트랜스포머는 트랜스포머의 출력을"
+    },
+    {
+      "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+      "output": " 철수는 사과 12개를 가지고 있었습니다. 철수는 사과 12개를 가지고 있었기 때문에, 철수가 12개를 가지고 있다는 것은 사실입니다. 철수는 사과 12개를 가지고 있었기 때문에, 철수가 12개를 가지고 있다는 것은 사실입니다. 철수는 사과 12개를 가지고 있었기 때문에, 철수가 12개를 가지고 있다는 것은 사실입니다. 철수는 사과 12개를 가지고 있었기 때문에, 철수가 12개를 가지고 있다는 것은"
+    }
+  ],
+  "train_meta": {
+    "run_name": "looped_relaxed_zero_2x",
+    "steps": 600,
+    "tokens_trained": 614400,
+    "peak_lr": 2.5e-05,
+    "kl_weight": 0.75,
+    "temp": 1.0,
+    "multi_loop_weights": null,
+    "params": {
+      "total": 410334208,
+      "embed": 113246208,
+      "unique_layers": 264269824,
+      "step_norms": 49152,
+      "lora": 32768000,
+      "gates": 0,
+      "non_embed": 297088000
+    },
+    "elapsed_sec": 600.7470290660858
+  },
+  "slug": "looped_relaxed_zero_2x"
+}

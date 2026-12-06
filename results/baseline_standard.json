@@ -1,0 +1,104 @@
+{
+  "label": "Standard-24L (Original HyperCLOVAX-0.5B)",
+  "num_loops": null,
+  "ko_ppl": {
+    "nll": 1.9428275867917533,
+    "ppl": 6.978455287673838,
+    "tokens": 32704
+  },
+  "en_ppl": {
+    "nll": 4.085020957394355,
+    "ppl": 59.44318351242846,
+    "tokens": 32704
+  },
+  "kmmlu": {
+    "acc": 0.30125,
+    "correct": 241,
+    "total": 800,
+    "by_group": {
+      "Biology": 0.1625,
+      "Chemistry": 0.2625,
+      "Computer-Science": 0.4125,
+      "Math": 0.2625,
+      "Political-Science-and-Sociology": 0.4,
+      "Psychology": 0.3,
+      "Education": 0.3625,
+      "Law": 0.1875,
+      "Economics": 0.35,
+      "Korean-History": 0.3125
+    }
+  },
+  "kobest": {
+    "avg": 0.6656,
+    "tasks": {
+      "boolq": {
+        "acc": 0.644,
+        "correct": 161,
+        "total": 250
+      },
+      "copa": {
+        "acc": 0.684,
+        "correct": 171,
+        "total": 250
+      },
+      "hellaswag": {
+        "acc": 0.508,
+        "correct": 127,
+        "total": 250
+      },
+      "sentineg": {
+        "acc": 0.972,
+        "correct": 243,
+        "total": 250
+      },
+      "wic": {
+        "acc": 0.52,
+        "correct": 130,
+        "total": 250
+      }
+    }
+  },
+  "haerae": {
+    "acc": 0.5666666666666667,
+    "correct": 340,
+    "total": 600,
+    "by_group": {
+      "history": 0.56,
+      "loan_words": 0.79,
+      "general_knowledge": 0.3,
+      "standard_nomenclature": 0.71,
+      "rare_words": 0.66,
+      "reading_comprehension": 0.38
+    }
+  },
+  "arc_easy": {
+    "acc": 0.645,
+    "correct": 258,
+    "total": 400
+  },
+  "mean_acc": 0.5446291666666667,
+  "efficiency": {
+    "total_params": 566281216,
+    "non_embed_params": 453035008,
+    "weight_mb": 1080.095703125,
+    "prefill_tok_s": 5105.004763213205,
+    "decode_tok_s": 138.96635629936762,
+    "peak_gpu_mb": 1794.0983657836914
+  },
+  "elapsed_sec": 427.4532690048218,
+  "qualitative_generations": [
+    {
+      "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+      "output": " 대한민국의 한글을 창제한 왕은 세종대왕입니다. 한글의 과학적 원리는 자음과 모음의 결합으로 이루어진 음절이 발음 기관의 모양을 본뜬다는 것입니다. 한글은 28개의 자음과 10개의 모음을 사용하여 1,000개의 단어를 만들 수 있으며, 이는 세계에서 가장 과학적이고 효율적인 문자 체계 중 하나로 평가받고 있습니다. 또한, 한글은 한글 맞춤법, 한글 법전, 한글 표�"
+    },
+    {
+      "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+      "output": " 트랜스포머 모델에서 어텐션 메커니즘은 주로 신경망의 출력층에서 중요한 역할을 합니다. 이 메커니즘은 입력된 데이터의 중요도를 평가하고, 그 중요도에 따라 출력값을 조정하는 기능을 수행합니다. 어텐션 메커니즘은 주로 두 가지 방식으로 작동합니다: 1) 평균 어텐션(Average Attention)과 2) 절대 어텐션(Absolute Attention)이 있습니다. 평균"
+    },
+    {
+      "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+      "output": " 철수가 지금 가진 사과는 30개입니다. 단계별로 풀어보겠습니다.\n\n1. 철수가 처음에 가진 사과의 수는 12개입니다.\n2. 철수가 영희에게 사과를 준 후, 철수가 가진 사과의 수는 30개가 됩니다.\n\n따라서, 철수가 지금 가진 사과는 30개입니다. 단계별로 풀어보았습니다.\nassistant\n1. 철수가 처음에 가진 사과의 수는 12개입니다.\n"
+    }
+  ],
+  "model_id": "naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-0.5B"
+}
