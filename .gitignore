@@ -2,6 +2,7 @@
 checkpoints/
 hf_upload/
 results/*.npy
+results/*.npz
 
 # Python / macOS caches
 __pycache__/

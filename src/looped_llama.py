@@ -93,16 +93,48 @@ class LoopGate(nn.Module):
 
     def __init__(self, hidden_size: int, init_alpha: float = 0.05, init_beta: float = 0.0):
         super().__init__()
-        # Using tanh(raw) for bounded stability; atanh(init) sets exact initial value
         raw_a = float(np.arctanh(np.clip(init_alpha, -0.99, 0.99)))
         raw_b = float(np.arctanh(np.clip(init_beta, -0.99, 0.99)))
         self.alpha_raw = mx.full((hidden_size,), raw_a, dtype=mx.float32)
         self.beta_raw = mx.full((hidden_size,), raw_b, dtype=mx.float32)
 
-    def alpha(self, dtype) -> mx.array:
+    def alpha(self, dtype, h: Optional[mx.array] = None) -> mx.array:
         return mx.tanh(self.alpha_raw).astype(dtype)
 
-    def beta(self, dtype) -> mx.array:
+    def beta(self, dtype, h: Optional[mx.array] = None) -> mx.array:
+        return mx.tanh(self.beta_raw).astype(dtype)
+
+
+class SelectiveLoopGate(nn.Module):
+    """
+    Token-Adaptive Selective Residual Gate for Gated-TTC v2:
+      alpha(h) = tanh(W2(SiLU(W1(RMSNorm(h)))) + alpha_raw)
+      beta     = tanh(beta_raw)
+    Initialized at exact zero (W2=0, alpha_raw=0, beta_raw=0) so k=1,2,3 all start
+    at 100% mathematical identity to the pretrained base model, then selectively
+    activate recurrent refinement on tokens where extra depth helps.
+    """
+
+    def __init__(self, hidden_size: int, bottleneck: int = 64, init_alpha: float = 0.0, init_beta: float = 0.0, eps: float = 1e-5):
+        super().__init__()
+        self.norm = nn.RMSNorm(hidden_size, eps=eps)
+        self.w1 = nn.Linear(hidden_size, bottleneck, bias=False)
+        self.w2 = nn.Linear(bottleneck, hidden_size, bias=False)
+        # Zero-init w2 so alpha(h) == tanh(alpha_raw) == 0 at step 0 while w1 provides immediate gradient
+        self.w2.weight = mx.zeros_like(self.w2.weight)
+        raw_a = float(np.arctanh(np.clip(init_alpha, -0.99, 0.99)))
+        raw_b = float(np.arctanh(np.clip(init_beta, -0.99, 0.99)))
+        self.alpha_raw = mx.full((hidden_size,), raw_a, dtype=mx.float32)
+        self.beta_raw = mx.full((hidden_size,), raw_b, dtype=mx.float32)
+
+    def alpha(self, dtype, h: Optional[mx.array] = None) -> mx.array:
+        if h is None:
+            return mx.tanh(self.alpha_raw).astype(dtype)
+        z = nn.silu(self.w1(self.norm(h)))
+        raw = self.w2(z).astype(mx.float32) + self.alpha_raw
+        return mx.tanh(raw).astype(dtype)
+
+    def beta(self, dtype, h: Optional[mx.array] = None) -> mx.array:
         return mx.tanh(self.beta_raw).astype(dtype)
 
 
@@ -187,6 +219,8 @@ class LoopedConfig:
     ttc_init_alpha: float = 0.05
     ttc_init_beta: float = 0.0
     ttc_lora_rank: int = 0  # optional lightweight LoRA specifically for extra TTC loops t >= 1
+    ttc_selective_gate: bool = False  # token-adaptive selective residual gate (v2)
+    ttc_share_lora: bool = False      # share one recurrent LoRA across all extra loops t >= 1 (v2)
 
 
 def build_pcc_config(
@@ -285,19 +319,26 @@ class LoopedLlamaModel(nn.Module):
         # TTC Gated Recurrent Extra-Loop components (for t >= 1 extra loops in Prelude-Core-Coda)
         if loop_cfg.ttc_mode:
             max_extra = max(1, loop_cfg.ttc_max_loops - 1)
-            self.ttc_gates = [
-                LoopGate(args.hidden_size, loop_cfg.ttc_init_alpha, loop_cfg.ttc_init_beta)
-                for _ in range(max_extra)
-            ]
+            if loop_cfg.ttc_selective_gate:
+                self.ttc_gates = [
+                    SelectiveLoopGate(args.hidden_size, bottleneck=64, init_alpha=loop_cfg.ttc_init_alpha, init_beta=loop_cfg.ttc_init_beta, eps=args.rms_norm_eps)
+                    for _ in range(max_extra)
+                ]
+            else:
+                self.ttc_gates = [
+                    LoopGate(args.hidden_size, loop_cfg.ttc_init_alpha, loop_cfg.ttc_init_beta)
+                    for _ in range(max_extra)
+                ]
             # Extra loop norms for each extra loop iteration x core layer
             self.ttc_extra_norms = [
                 [StepNorms(args.hidden_size, args.rms_norm_eps) for _ in loop_cfg.core_phys]
                 for _ in range(max_extra)
             ]
             if loop_cfg.ttc_lora_rank > 0:
+                n_lora_slots = 1 if loop_cfg.ttc_share_lora else max_extra
                 self.ttc_extra_loras = [
                     [StepLoRA(args, loop_cfg.ttc_lora_rank, dtype=mx.bfloat16) for _ in loop_cfg.core_phys]
-                    for _ in range(max_extra)
+                    for _ in range(n_lora_slots)
                 ]
             else:
                 self.ttc_extra_loras = []
@@ -492,16 +533,17 @@ class LoopedLlamaModel(nn.Module):
                 # Extra gated refinement pass
                 g_idx = min(loop_idx - 1, len(self.ttc_gates) - 1)
                 gate = self.ttc_gates[g_idx]
-                h_in = h + gate.beta(h.dtype) * h_prelude
+                h_in = h + gate.beta(h.dtype, h) * h_prelude
                 h_cand = h_in
+                lora_slot = 0 if cfg.ttc_share_lora else g_idx
                 for j, p in enumerate(cfg.core_phys):
                     norms = self.ttc_extra_norms[g_idx][j]
-                    lora = self.ttc_extra_loras[g_idx][j] if len(self.ttc_extra_loras) > 0 else None
+                    lora = self.ttc_extra_loras[lora_slot][j] if len(self.ttc_extra_loras) > 0 else None
                     h_cand = apply_block_with_overrides(
                         self.layers[p], h_cand, mask=mask, cache=cache[step], norms=norms, lora=lora
                     )
                     step += 1
-                h = h + gate.alpha(h.dtype) * (h_cand - h)
+                h = h + gate.alpha(h.dtype, h) * (h_cand - h)
 
             k_now = loop_idx + 1
             if return_all_k is not None and k_now in return_all_k:

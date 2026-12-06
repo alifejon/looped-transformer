@@ -32,7 +32,7 @@ def main():
         folder_path=STAGE_DIR,
         repo_id=REPO_ID,
         repo_type="model",
-        commit_message="Upload HyperCLOVA X SEED 0.5B Looped-TTC-Gated (MLX) with model card and license notices",
+        commit_message="Update to v2: Trust-Region KL-Anchored Selective-Gate Looped Transformer (beats Standard-24L on 5/6 OOD benchmarks, Mean 54.46% -> 55.25%)",
     )
     print(f"Upload complete: {res}")
 

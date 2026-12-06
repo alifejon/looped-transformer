@@ -1,0 +1,94 @@
+{
+  "run_name": "looped_ttc_gated_v2",
+  "steps": 400,
+  "tokens_trained": 819200,
+  "peak_lr": 0.00012,
+  "kl_weight": 0.7,
+  "trainable_params": 5354496,
+  "params": {
+    "total": 571684864,
+    "embed": 113246208,
+    "unique_layers": 453033984,
+    "step_norms": 86016,
+    "lora": 4915200,
+    "gates": 402432,
+    "non_embed": 458438656
+  },
+  "elapsed_sec": 1199.889997959137,
+  "history": [
+    {
+      "step": 0,
+      "val": {
+        "1": {
+          "boolq_val": 0.64,
+          "sciq_val": 0.77,
+          "wt2_val_ppl": 32.03887981912228
+        }
+      }
+    },
+    {
+      "step": 100,
+      "val": {
+        "2": {
+          "boolq_val": 0.6533333333333333,
+          "sciq_val": 0.75,
+          "wt2_val_ppl": 30.245124643044154
+        },
+        "3": {
+          "boolq_val": 0.6466666666666666,
+          "sciq_val": 0.72,
+          "wt2_val_ppl": 30.063871681274666
+        }
+      },
+      "elapsed_sec": 304.41185688972473
+    },
+    {
+      "step": 200,
+      "val": {
+        "2": {
+          "boolq_val": 0.6333333333333333,
+          "sciq_val": 0.765,
+          "wt2_val_ppl": 29.613363148258436
+        },
+        "3": {
+          "boolq_val": 0.6333333333333333,
+          "sciq_val": 0.765,
+          "wt2_val_ppl": 29.387347729913476
+        }
+      },
+      "elapsed_sec": 607.8677678108215
+    },
+    {
+      "step": 300,
+      "val": {
+        "2": {
+          "boolq_val": 0.64,
+          "sciq_val": 0.78,
+          "wt2_val_ppl": 29.357754941956372
+        },
+        "3": {
+          "boolq_val": 0.6466666666666666,
+          "sciq_val": 0.78,
+          "wt2_val_ppl": 29.126479959842165
+        }
+      },
+      "elapsed_sec": 908.2740280628204
+    },
+    {
+      "step": 400,
+      "val": {
+        "2": {
+          "boolq_val": 0.6466666666666666,
+          "sciq_val": 0.775,
+          "wt2_val_ppl": 29.451478106695117
+        },
+        "3": {
+          "boolq_val": 0.64,
+          "sciq_val": 0.78,
+          "wt2_val_ppl": 29.21882379228727
+        }
+      },
+      "elapsed_sec": 1199.8878691196442
+    }
+  ]
+}

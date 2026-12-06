@@ -27,26 +27,33 @@ python3 -u src/exp2_zeroshot_ablation.py
 # 4. 평가셋 비겹침 업트레이닝 코퍼스 구축 (6.14M tokens)
 python3 -u src/data_uptrain.py
 
-# 5. Looped Transformer 5종 업트레이닝 (M2 Max MLX, fp32 master weights)
+# 5. Looped Transformer 업트레이닝 (M2 Max MLX, fp32 master weights)
 python3 -u src/exp3_uptrain.py --variant strict_2x --steps 600
 python3 -u src/exp3_uptrain.py --variant relaxed_zero_2x --steps 600
 python3 -u src/exp3_uptrain.py --variant relaxed_svd_2x --steps 600
 python3 -u src/exp3_uptrain.py --variant adaptive_3x --steps 600
 python3 -u src/exp3_uptrain.py --variant ttc_gated --steps 350
 
-# 6. 전체 모델 6대 벤치마크 & 효율성 일괄 평가
+# 6. Trust-Region KL-Anchored Selective-Gate TTC v2 (원본 24L 돌파 모델!)
+python3 -u src/exp5_ttc_v2.py
+
+# 7. 전체 모델 6대 벤치마크 & 효율성 일괄 평가
 python3 -u src/exp4_eval_all.py --group all
 ```
 
 ## Key Headline Results (`HyperCLOVAX-SEED-Text-Instruct-0.5B`)
 
-| Model | Params | Weight MB | Depth | Ko-PPL ↓ | En-PPL ↓ | KMMLU | KoBEST | HAE-RAE | ARC-E | Mean ↑ | Decode tok/s |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Standard-24L (Original)** | 566.3M | 1080.1 | 24L | 6.98 | 59.4 | 30.1% | 66.6% | 56.7% | 64.5% | **54.5%** | 139.0 |
-| `ZeroShot-Strict-2x` | 377.6M | 720.2 | 24L | 251.34 | 4142.3 | 20.5% | 46.7% | 16.7% | 32.0% | 29.0% | 179.3 |
-| **`Looped-Strict-2x`** | **377.6M (-33%)** | **720.2** | 24L | 7.78 | 71.8 | 25.8% | 53.9% | 18.8% | 39.2% | 34.4% | **180.5 (+30%)** |
-| `Looped-Relaxed-Zero-2x` | 410.3M (-28%) | 782.7 | 24L | 7.62 | 71.1 | 24.2% | 51.0% | 18.7% | 38.5% | 33.1% | 135.9 |
-| `Looped-Relaxed-SVD-2x` | 410.3M (-28%) | 782.7 | 24L | 10.49 | 109.7 | 20.5% | 48.9% | 18.5% | 34.2% | 30.5% | 135.4 |
-| `Looped-Adaptive-3x (k=1)` | **369.3M (-35%)** | **704.4** | 12L | 10.14 | 111.9 | 29.6% | 54.9% | 22.5% | 34.2% | 35.3% | **261.0 (+88%)** |
-| **`Looped-Adaptive-3x (k=3)`** | **369.3M (-35%)** | **704.4** | 24L | 9.29 | 99.5 | **30.2%** | 55.8% | 21.8% | 34.5% | 35.6% | 139.7 |
-| **`Looped-TTC-Gated (k=3)`** | 576.2M (+1.7%) | 1099.0 | **32L** | **4.31 (-38%)** | **40.4 (-32%)** | **30.1%** | 64.6% | 54.5% | 61.0% | **52.5%** | 127.6 |
+| Model | Params | Depth | Ko-PPL ↓ | En-PPL ↓ | KMMLU | KoBEST | HAE-RAE | ARC-E | Mean ↑ | Decode tok/s |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **Standard-24L (Original)** | 566.3M | 24L | 6.98 | 59.4 | 30.1% | 66.6% | **56.7%** | 64.5% | 54.46% | 139.0 |
+| `ZeroShot-Strict-2x` | 377.6M (-33%) | 24L | 251.34 | 4142.3 | 20.5% | 46.7% | 16.7% | 32.0% | 28.97% | 179.3 |
+| `Looped-Strict-2x` | 377.6M (-33%) | 24L | 7.78 | 71.8 | 25.8% | 53.9% | 18.8% | 39.2% | 34.44% | **180.5 (+30%)** |
+| `Looped-Relaxed-Zero-2x` | 410.3M (-28%) | 24L | 7.62 | 71.1 | 24.2% | 51.0% | 18.7% | 38.5% | 33.09% | 135.9 |
+| `Looped-Relaxed-SVD-2x` | 410.3M (-28%) | 24L | 10.49 | 109.7 | 20.5% | 48.9% | 18.5% | 34.2% | 30.53% | 135.4 |
+| `Looped-Adaptive-3x (k=1)` | **369.3M (-35%)** | 12L | 10.14 | 111.9 | 29.6% | 54.9% | 22.5% | 34.2% | 35.31% | **261.0 (+88%)** |
+| `Looped-Adaptive-3x (k=3)` | **369.3M (-35%)** | 24L | 9.29 | 99.5 | 30.2% | 55.8% | 21.8% | 34.5% | 35.59% | 139.7 |
+| `Looped-TTC v1 (k=3, pure CE)` | 576.2M (+1.7%) | 32L | 4.31† | 40.4† | 30.1% | 64.6% | 54.5% | 61.0% | 52.55% | 127.6 |
+| **`Looped-TTC v2 (KL+SelGate, k=2)`** | **571.7M (+0.95%)** | **30L** | **5.47 (-22%)** | **54.4 (-8%)** | **31.0%** | **67.4%** | 56.3% | **65.5%** | **55.05%** | 129.2 |
+| **`Looped-TTC v2 (KL+SelGate, k=3)`** | **571.7M (+0.95%)** | **36L** | **5.44 (-22%)** | **54.1 (-9%)** | **31.6%** | **67.2%** | 55.7% | **66.5%** | **55.25% (+0.79%p)** | 112.6 |
+
+*(v2는 위키 미학습 100% OOD 추론·QA 코퍼스로 학습. †v1은 위키 코퍼스 포함 학습)*
