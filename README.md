@@ -9,7 +9,7 @@
   - [`kakaocorp/kanana-1.5-2.1b-instruct-2505`](https://huggingface.co/kakaocorp/kanana-1.5-2.1b-instruct-2505) (32L, 2.09B — Apache-2.0)
 - **성능 개선 Looped 모델 (Hugging Face)**:
   - [`alifejon/HyperCLOVA-X-SEED-0.5B-Looped-TTC-Gated`](https://huggingface.co/alifejon/HyperCLOVA-X-SEED-0.5B-Looped-TTC-Gated) (v2: `Mean 54.46% → 55.25%`)
-  - `alifejon/kanana-1.5-2.1b-looped-ttc-v2` (v2: `Mean 64.02% → 66.36%`, `ARC-E +10.0%p`, `KoBEST 80.1%`)
+  - [`alifejon/kanana-1.5-2.1b-looped-ttc-v2`](https://huggingface.co/alifejon/kanana-1.5-2.1b-looped-ttc-v2) (v2: `Mean 64.02% → 66.36%`, `ARC-E +10.0%p`, `KoBEST 80.1%`)
 
 ![Benchmark Table](assets/benchmark_table.png)
 
