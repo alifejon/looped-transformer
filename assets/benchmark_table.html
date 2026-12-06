@@ -5,43 +5,37 @@
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
-    width: 1500px;
+    width: 1520px;
     background: #ffffff;
     font-family: "Apple SD Gothic Neo", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
     color: #111827;
-    padding: 36px 46px 30px 46px;
+    padding: 34px 44px 28px 44px;
   }
 
-  .header {
-    margin-bottom: 18px;
-  }
+  .header { margin-bottom: 16px; }
   h1 {
-    font-size: 23px;
+    font-size: 22.5px;
     font-weight: 700;
     letter-spacing: -0.02em;
     color: #111827;
     margin-bottom: 5px;
   }
-  .sub {
-    font-size: 13.5px;
-    color: #4b5563;
-    line-height: 1.45;
-  }
+  .sub { font-size: 13px; color: #4b5563; line-height: 1.45; }
 
   table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 14px;
+    font-size: 13.8px;
     font-variant-numeric: tabular-nums;
     border-top: 2px solid #111827;
     border-bottom: 2px solid #111827;
   }
 
   thead th {
-    padding: 10px 9px;
+    padding: 9.5px 9px;
     text-align: right;
     font-weight: 700;
-    font-size: 12.5px;
+    font-size: 12.2px;
     color: #111827;
     border-bottom: 1.5px solid #111827;
     background: #ffffff;
@@ -51,7 +45,7 @@
   thead th:last-child { padding-right: 8px; }
 
   tbody td {
-    padding: 9.5px 9px;
+    padding: 8.5px 9px;
     text-align: right;
     color: #1f2937;
     border-bottom: 1px solid #e5e7eb;
@@ -66,8 +60,20 @@
   tbody td:last-child { padding-right: 8px; }
   tbody tr:last-child td { border-bottom: none; }
 
+  tr.group-hdr td {
+    background: #f3f4f6;
+    font-weight: 700;
+    font-size: 12.5px;
+    color: #374151;
+    padding: 7px 8px;
+    border-top: 1px solid #9ca3af;
+    border-bottom: 1px solid #d1d5db;
+    text-align: left;
+  }
+  tbody tr.group-hdr:first-child td { border-top: none; }
+
   tr.sec-end td { border-bottom: 1px solid #9ca3af; }
-  tr.row-base { background: #f9fafb; }
+  tr.row-base { background: #fafafa; }
   tr.row-base td:first-child { font-weight: 700; }
   tr.row-v2 { background: #f2f8f5; }
   tr.row-v2 td:first-child { font-weight: 700; }
@@ -76,21 +82,21 @@
 
   .b { font-weight: 700; color: #111827; }
   .up { font-weight: 700; color: #047857; }
-  .dim { font-size: 12px; color: #6b7280; font-weight: 400; }
+  .dim { font-size: 11.8px; color: #6b7280; font-weight: 400; }
 
   .footnote {
-    margin-top: 14px;
+    margin-top: 13px;
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    gap: 24px;
+    gap: 20px;
     font-size: 11.5px;
     color: #6b7280;
     line-height: 1.4;
   }
   .footnote .mono {
     font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    font-size: 11.5px;
+    font-size: 11.3px;
     color: #374151;
     white-space: nowrap;
   }
@@ -98,9 +104,9 @@
 </head>
 <body>
   <div class="header">
-    <h1>Standard Transformer → Looped Transformer 변환 전후 벤치마크 비교</h1>
+    <h1>국산 Standard Transformer → Looped Transformer 변환 벤치마크 비교 (0.5B &amp; 2.1B)</h1>
     <div class="sub">
-      Base Model: <strong>naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-0.5B</strong> (24L, 566.3M, bfloat16) · Apple M2 Max (64GB, MLX) · 6대 벤치마크 (3,050문항 + 65K PPL)
+      Hardware: Apple M2 Max (64GB, MLX, bfloat16) · Eval: 6대 벤치마크 (KMMLU 800 + KoBEST 1,250 + HAE-RAE 600 + ARC-Easy 400 = 3,050문항 + 65K PPL)
     </div>
   </div>
 
@@ -122,8 +128,11 @@
       </tr>
     </thead>
     <tbody>
-      <tr class="row-base sec-end">
-        <td>Standard-24L (Original)</td>
+      <tr class="group-hdr">
+        <td colspan="12">A. Naver HyperCLOVAX-SEED-Text-Instruct-0.5B (24L Standard Llama) — Powered by HyperCLOVA X</td>
+      </tr>
+      <tr class="row-base">
+        <td>Standard-24L (Original, k=1)</td>
         <td>566.3M</td>
         <td>24L</td>
         <td>6.98</td>
@@ -136,7 +145,7 @@
         <td>54.46%</td>
         <td>139.0</td>
       </tr>
-      <tr class="row-muted sec-end">
+      <tr class="row-muted">
         <td>ZeroShot-Strict-2x (P2+C10×2+D2, last)</td>
         <td>377.6M <span class="dim">(-33%)</span></td>
         <td>24L</td>
@@ -165,60 +174,32 @@
         <td class="up">180.5 <span class="dim">(+30%)</span></td>
       </tr>
       <tr>
-        <td>Looped-Relaxed-Zero-2x (14u, Zero-LoRA64)</td>
+        <td>Looped-Relaxed-Zero-2x / SVD-2x (14u, r=64)</td>
         <td>410.3M <span class="dim">(-28%)</span></td>
         <td>24L</td>
-        <td>7.62</td>
-        <td>71.1</td>
-        <td>24.2%</td>
-        <td>51.0%</td>
+        <td>7.62 / 10.49</td>
+        <td>71.1 / 109.7</td>
+        <td>24.2 / 20.5%</td>
+        <td>51.0 / 48.9%</td>
         <td>49.2 / 43.2%</td>
-        <td>18.7%</td>
-        <td>38.5%</td>
-        <td>33.09%</td>
+        <td>18.7 / 18.5%</td>
+        <td>38.5 / 34.2%</td>
+        <td>33.1 / 30.5%</td>
         <td>135.9</td>
       </tr>
       <tr>
-        <td>Looped-Relaxed-SVD-2x (14u, Bae et al.)</td>
-        <td>410.3M <span class="dim">(-28%)</span></td>
-        <td>24L</td>
-        <td>10.49</td>
-        <td>109.7</td>
-        <td>20.5%</td>
-        <td>48.9%</td>
-        <td>49.2 / 39.2%</td>
-        <td>18.5%</td>
-        <td>34.2%</td>
-        <td>30.53%</td>
-        <td>135.4</td>
-      </tr>
-      <tr>
-        <td>Looped-Adaptive-3x (12u, k=1 Early-Exit)</td>
+        <td>Looped-Adaptive-3x (12u, k=1→3)</td>
         <td>369.3M <span class="dim">(-35%)</span></td>
-        <td>12L</td>
-        <td>10.14</td>
-        <td>111.9</td>
-        <td>29.6%</td>
-        <td>54.9%</td>
-        <td>51.6 / 39.2%</td>
-        <td>22.5%</td>
-        <td>34.2%</td>
-        <td>35.31%</td>
-        <td class="up">261.0 <span class="dim">(+88%)</span></td>
-      </tr>
-      <tr class="sec-end">
-        <td>Looped-Adaptive-3x (12u, k=3 Full)</td>
-        <td>369.3M <span class="dim">(-35%)</span></td>
-        <td>24L</td>
-        <td>9.29</td>
-        <td>99.5</td>
+        <td>12L→24L</td>
+        <td>10.14→9.29</td>
+        <td>111.9→99.5</td>
         <td>30.2%</td>
         <td>55.8%</td>
         <td>50.0 / 38.8%</td>
         <td>21.8%</td>
         <td>34.5%</td>
         <td>35.59%</td>
-        <td>139.7</td>
+        <td class="up">261.0→139.7</td>
       </tr>
       <tr class="row-muted">
         <td>Looped-TTC v1 (k=3, pure CE, no KL anchor)</td>
@@ -262,12 +243,58 @@
         <td class="up">55.25% <span class="dim">(+0.8)</span></td>
         <td>112.6</td>
       </tr>
+
+      <tr class="group-hdr">
+        <td colspan="12">B. Kakao Kanana-1.5-2.1B-Instruct (32L Standard Llama, Apache-2.0) — Cross-Scale Validation</td>
+      </tr>
+      <tr class="row-base">
+        <td>Standard-32L (Original, k=1)</td>
+        <td>2,087.0M</td>
+        <td>32L</td>
+        <td>4.37</td>
+        <td>17.98</td>
+        <td class="b">43.3%</td>
+        <td>79.8%</td>
+        <td>87.6 / 58.0%</td>
+        <td class="b">68.8%</td>
+        <td>64.3%</td>
+        <td>64.02%</td>
+        <td>66.3</td>
+      </tr>
+      <tr class="row-v2">
+        <td>Looped-TTC v2 (KL+SelGate, k=2) *</td>
+        <td>2,099.4M <span class="dim">(+0.59%)</span></td>
+        <td>40L</td>
+        <td class="up">3.80 <span class="dim">(-13%)</span></td>
+        <td class="up">17.15 <span class="dim">(-5%)</span></td>
+        <td>43.1%</td>
+        <td class="up">80.1%</td>
+        <td class="up">88.0 / 57.6%</td>
+        <td>68.0%</td>
+        <td class="up">74.0% <span class="dim">(+9.8)</span></td>
+        <td class="up">66.30% <span class="dim">(+2.3)</span></td>
+        <td>51.5</td>
+      </tr>
+      <tr class="row-v2">
+        <td>Looped-TTC v2 (KL+SelGate, k=3) *</td>
+        <td>2,099.4M <span class="dim">(+0.59%)</span></td>
+        <td>48L</td>
+        <td class="up">3.79 <span class="dim">(-13%)</span></td>
+        <td class="up">17.14 <span class="dim">(-5%)</span></td>
+        <td>43.1%</td>
+        <td class="up">80.1%</td>
+        <td class="up">88.0 / 57.6%</td>
+        <td>68.0%</td>
+        <td class="up">74.3% <span class="dim">(+10.0)</span></td>
+        <td class="up">66.36% <span class="dim">(+2.3)</span></td>
+        <td>41.7</td>
+      </tr>
     </tbody>
   </table>
 
   <div class="footnote">
-    <div>* v2: 위키 미학습 100% OOD 학습 (k=1 원본 24L 항등) · †v1: 위키 포함 · Powered by HyperCLOVA X</div>
-    <div class="mono">github.com/alifejon/looped-transformer · hf.co/alifejon/HyperCLOVA-X-SEED-0.5B-Looped-TTC-Gated</div>
+    <div>* v2: 위키 미학습 100% OOD 추론·과학 QA 학습 (k=1 원본 항등 오차 0.000000) · †v1: 위키 포함 학습</div>
+    <div class="mono">github.com/alifejon/looped-transformer · hf.co/alifejon</div>
   </div>
 </body>
 </html>

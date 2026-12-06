@@ -1,0 +1,105 @@
+{
+  "label": "Kanana-1.5-2.1B Standard-32L (Original)",
+  "num_loops": null,
+  "ko_ppl": {
+    "nll": 1.475000549435849,
+    "ppl": 4.371038174534168,
+    "tokens": 32704
+  },
+  "en_ppl": {
+    "nll": 2.889206276014593,
+    "ppl": 17.97903354651585,
+    "tokens": 32704
+  },
+  "kmmlu": {
+    "acc": 0.4325,
+    "correct": 346,
+    "total": 800,
+    "by_group": {
+      "Korean-History": 0.45,
+      "Biology": 0.325,
+      "Chemistry": 0.3375,
+      "Computer-Science": 0.6625,
+      "Math": 0.275,
+      "Psychology": 0.3,
+      "Political-Science-and-Sociology": 0.525,
+      "Education": 0.7125,
+      "Law": 0.25,
+      "Economics": 0.4875
+    }
+  },
+  "kobest": {
+    "avg": 0.7976000000000001,
+    "tasks": {
+      "boolq": {
+        "acc": 0.876,
+        "correct": 219,
+        "total": 250
+      },
+      "copa": {
+        "acc": 0.804,
+        "correct": 201,
+        "total": 250
+      },
+      "hellaswag": {
+        "acc": 0.58,
+        "correct": 145,
+        "total": 250
+      },
+      "sentineg": {
+        "acc": 0.988,
+        "correct": 247,
+        "total": 250
+      },
+      "wic": {
+        "acc": 0.74,
+        "correct": 185,
+        "total": 250
+      }
+    }
+  },
+  "haerae": {
+    "acc": 0.6883333333333334,
+    "correct": 413,
+    "total": 600,
+    "by_group": {
+      "history": 0.9,
+      "general_knowledge": 0.4,
+      "loan_words": 0.79,
+      "standard_nomenclature": 0.87,
+      "rare_words": 0.74,
+      "reading_comprehension": 0.43
+    }
+  },
+  "arc_easy": {
+    "acc": 0.6425,
+    "correct": 257,
+    "total": 400
+  },
+  "mean_acc": 0.6402333333333334,
+  "efficiency": {
+    "total_params": 2086984704,
+    "non_embed_params": 1857144576,
+    "weight_mb": 3980.607421875,
+    "prefill_tok_s": 1682.9967959010417,
+    "decode_tok_s": 66.31814808071337,
+    "peak_gpu_mb": 4451.755439758301
+  },
+  "elapsed_sec": 1169.292778968811,
+  "qualitative_generations": [
+    {
+      "prompt": "질문: 대한민국의 한글을 창제한 왕은 누구이며, 한글의 과학적 원리를 간단히 설명해 주세요.\n답변:",
+      "output": " 대한민국의 한글을 창제한 왕은 세종대왕입니다. 세종대왕은 1443년에 한글(훈민정음)을 창제하였으며, 이는 과학적이고 체계적인 문자 체계입니다. 한글의 과학적 원리는 다음과 같습니다: 자음(ㄱ, ㄴ, ㅁ, ㅅ, ㅇ)은 발음기관의 모양을 본떠 만들었고, 모음("
+    },
+    {
+      "prompt": "질문: 트랜스포머(Transformer) 모델에서 어텐션 메커니즘의 핵심 역할을 3문장 이내로 설명해 주세요.\n답변:",
+      "output": " 트랜스포머의 어텐션 메커니즘은 입력 시퀀스의 각 단어를 다른 단어와의 관계를 고려하여 가중치를 부여하는 방식입니다. 이를 통해 모델은 중요한 정보에 더 높은 가중치를 주어, 문맥 이해와 의미 추출에 효과적입니다. 어텐션은 정보의 흐름을 유연하게 조절하여, 문장 내 단어 간의 복잡한 관계"
+    },
+    {
+      "prompt": "질문: 철수는 사과 12개를 가지고 있었습니다. 영희에게 5개를 주고, 마트에서 8개를 더 샀다면 철수가 지금 가진 사과는 몇 개인가요? 단계별로 풀어주세요.\n답변:",
+      "output": "  \n철수는 처음에 사과 12개를 가지고 있었습니다.  \n영희에게 5개를 주었으니, 철수의 사과 개수는 12 - 5 = 7개가 됩니다.  \n그 다음, 마트에서 8개를 더 샀으니, 7 + 8 = 15개가 됩니다.  \n\n**정답: 15개**입니다.[특징주]삼성전자, "
+    }
+  ],
+  "model_id": "kakaocorp/kanana-1.5-2.1b-instruct-2505",
+  "slug": "kanana_baseline_standard"
+}

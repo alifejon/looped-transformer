@@ -726,11 +726,36 @@ def convert_standard_to_looped(
     return looped
 
 
+def load_base_llama(model_id: str):
+    """
+    Load a Hugging Face Llama-architecture model + tokenizer in MLX.
+    Handles models with explicit head_dim where hidden_size % num_attention_heads != 0
+    (e.g., Kakao Kanana-1.5-2.1B) cleanly under transformers >= 5.x.
+    """
+    import json
+    from pathlib import Path
+    from huggingface_hub import snapshot_download
+    from mlx_lm.utils import load_model
+    from transformers import PreTrainedTokenizerFast
+
+    local_dir = Path(snapshot_download(model_id))
+    model, _ = load_model(local_dir)
+    tcfg_path = local_dir / "tokenizer_config.json"
+    tcfg = json.load(open(tcfg_path, "r", encoding="utf-8")) if tcfg_path.exists() else {}
+    tok = PreTrainedTokenizerFast(
+        tokenizer_file=str(local_dir / "tokenizer.json"),
+        bos_token=tcfg.get("bos_token"),
+        eos_token=tcfg.get("eos_token"),
+        pad_token=tcfg.get("pad_token") or tcfg.get("eos_token"),
+    )
+    return model, tok
+
+
 def load_looped_from_dir(model_dir: str):
     """Load a self-contained LoopedLlamaModel + tokenizer from a local directory."""
     import json
     import os
-    from transformers import AutoTokenizer
+    from transformers import PreTrainedTokenizerFast
 
     with open(os.path.join(model_dir, "config.json"), "r", encoding="utf-8") as f:
         args = ModelArgs.from_dict(json.load(f))
@@ -740,7 +765,14 @@ def load_looped_from_dir(model_dir: str):
     weights = mx.load(os.path.join(model_dir, "model.safetensors"))
     model.load_weights(list(weights.items()))
     mx.eval(model.parameters())
-    tokenizer = AutoTokenizer.from_pretrained(model_dir)
+    tcfg_path = os.path.join(model_dir, "tokenizer_config.json")
+    tcfg = json.load(open(tcfg_path, "r", encoding="utf-8")) if os.path.exists(tcfg_path) else {}
+    tokenizer = PreTrainedTokenizerFast(
+        tokenizer_file=os.path.join(model_dir, "tokenizer.json"),
+        bos_token=tcfg.get("bos_token"),
+        eos_token=tcfg.get("eos_token"),
+        pad_token=tcfg.get("pad_token") or tcfg.get("eos_token"),
+    )
     return model, tokenizer
 
 

@@ -1,0 +1,95 @@
+{
+  "model_id": "kakaocorp/kanana-1.5-2.1b-instruct-2505",
+  "run_name": "kanana_ttc_gated_v2",
+  "steps": 350,
+  "tokens_trained": 358400,
+  "peak_lr": 8e-05,
+  "kl_weight": 0.75,
+  "trainable_params": 12291840,
+  "params": {
+    "total": 2099391232,
+    "embed": 229840128,
+    "unique_layers": 1857142784,
+    "step_norms": 200704,
+    "lora": 11501568,
+    "gates": 704256,
+    "non_embed": 1869551104
+  },
+  "elapsed_sec": 2961.3976459503174,
+  "history": [
+    {
+      "step": 0,
+      "val": {
+        "1": {
+          "boolq_val": 0.86,
+          "sciq_val": 0.86,
+          "wt2_val_ppl": 13.150290972422123
+        }
+      }
+    },
+    {
+      "step": 100,
+      "val": {
+        "2": {
+          "boolq_val": 0.8733333333333333,
+          "sciq_val": 0.88,
+          "wt2_val_ppl": 12.62839884377216
+        },
+        "3": {
+          "boolq_val": 0.8733333333333333,
+          "sciq_val": 0.88,
+          "wt2_val_ppl": 12.626401419088765
+        }
+      },
+      "elapsed_sec": 820.3431408405304
+    },
+    {
+      "step": 200,
+      "val": {
+        "2": {
+          "boolq_val": 0.8733333333333333,
+          "sciq_val": 0.875,
+          "wt2_val_ppl": 12.636089338692548
+        },
+        "3": {
+          "boolq_val": 0.8866666666666667,
+          "sciq_val": 0.875,
+          "wt2_val_ppl": 12.644147475099976
+        }
+      },
+      "elapsed_sec": 1589.804429769516
+    },
+    {
+      "step": 300,
+      "val": {
+        "2": {
+          "boolq_val": 0.8733333333333333,
+          "sciq_val": 0.875,
+          "wt2_val_ppl": 12.606867662014071
+        },
+        "3": {
+          "boolq_val": 0.88,
+          "sciq_val": 0.875,
+          "wt2_val_ppl": 12.604441053161167
+        }
+      },
+      "elapsed_sec": 2348.240706920624
+    },
+    {
+      "step": 350,
+      "val": {
+        "2": {
+          "boolq_val": 0.8733333333333333,
+          "sciq_val": 0.875,
+          "wt2_val_ppl": 12.60152422016116
+        },
+        "3": {
+          "boolq_val": 0.88,
+          "sciq_val": 0.88,
+          "wt2_val_ppl": 12.599143284350466
+        }
+      },
+      "elapsed_sec": 2961.396603822708
+    }
+  ]
+}
