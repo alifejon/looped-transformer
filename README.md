@@ -7,7 +7,7 @@
 - **대상 국산 모델**: [`naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-0.5B`](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-0.5B) (Powered by HyperCLOVA X)
 - **성능 개선 모델 (Hugging Face)**: [`alifejon/HyperCLOVA-X-SEED-0.5B-Looped-TTC-Gated`](https://huggingface.co/alifejon/HyperCLOVA-X-SEED-0.5B-Looped-TTC-Gated)
 
-![Benchmark Summary](assets/benchmark_summary_x.png)
+![Benchmark Table](assets/benchmark_table.png)
 
 ## Quick Reproduction
 
