@@ -5,7 +5,9 @@
 자세한 실험 가설, 분석 및 벤치마크 결과는 [EXPERIMENT_REPORT.md](EXPERIMENT_REPORT.md)를 참고하세요.
 
 - **대상 국산 모델**: [`naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-0.5B`](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-0.5B) (Powered by HyperCLOVA X)
-- **성능 개선 모델 (Hugging Face)**: `alifejon/HyperCLOVA-X-SEED-0.5B-Looped-TTC-Gated` (로컬 스테이징 후 `scripts/upload_to_hf.py`로 배포)
+- **성능 개선 모델 (Hugging Face)**: [`alifejon/HyperCLOVA-X-SEED-0.5B-Looped-TTC-Gated`](https://huggingface.co/alifejon/HyperCLOVA-X-SEED-0.5B-Looped-TTC-Gated)
+
+![Benchmark Summary](assets/benchmark_summary_x.png)
 
 ## Quick Reproduction
 
