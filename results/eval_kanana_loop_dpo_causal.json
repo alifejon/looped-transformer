@@ -1,0 +1,396 @@
+{
+  "part1_arc_ppl": {
+    "stock_T1": {
+      "arc_e": 0.6425,
+      "arc_c": 0.51,
+      "arc_mean": 0.5762499999999999,
+      "ko_ppl": 4.483554727035796,
+      "en_ppl": 16.1328197391337,
+      "sec": 110.55659103393555
+    },
+    "phA_0LoRA_T2": {
+      "arc_e": 0.63,
+      "arc_c": 0.5025,
+      "arc_mean": 0.5662499999999999,
+      "ko_ppl": 4.504091899311549,
+      "en_ppl": 17.2679306907638,
+      "sec": 137.44308471679688,
+      "mcnemar_800": {
+        "n": 800,
+        "base_acc": 0.57625,
+        "cand_acc": 0.56625,
+        "delta_pp": -1.0,
+        "wins": 41,
+        "losses": 49,
+        "net": -8,
+        "p_value": 0.4607924727189715
+      }
+    },
+    "phA_0LoRA_T3": {
+      "arc_e": 0.6375,
+      "arc_c": 0.515,
+      "arc_mean": 0.5762499999999999,
+      "ko_ppl": 4.564970256227303,
+      "en_ppl": 17.50304124026879,
+      "sec": 163.62863993644714,
+      "mcnemar_800": {
+        "n": 800,
+        "base_acc": 0.57625,
+        "cand_acc": 0.57625,
+        "delta_pp": 0.0,
+        "wins": 48,
+        "losses": 48,
+        "net": 0,
+        "p_value": 1.0
+      }
+    },
+    "phB_ctrl_T1": {
+      "arc_e": 0.635,
+      "arc_c": 0.505,
+      "arc_mean": 0.5700000000000001,
+      "ko_ppl": 4.461811324558536,
+      "en_ppl": 16.103476434922722,
+      "sec": 118.33134317398071,
+      "mcnemar_800": {
+        "n": 800,
+        "base_acc": 0.57625,
+        "cand_acc": 0.57,
+        "delta_pp": -0.625,
+        "wins": 1,
+        "losses": 6,
+        "net": -5,
+        "p_value": 0.125
+      }
+    },
+    "phB_anchor_T2": {
+      "arc_e": 0.635,
+      "arc_c": 0.505,
+      "arc_mean": 0.5700000000000001,
+      "ko_ppl": 4.461811324558536,
+      "en_ppl": 16.103476434922722,
+      "sec": 118.71061491966248,
+      "mcnemar_800": {
+        "n": 800,
+        "base_acc": 0.57625,
+        "cand_acc": 0.57,
+        "delta_pp": -0.625,
+        "wins": 1,
+        "losses": 6,
+        "net": -5,
+        "p_value": 0.125
+      }
+    },
+    "phB_loop_T2": {
+      "arc_e": 0.6325,
+      "arc_c": 0.495,
+      "arc_mean": 0.56375,
+      "ko_ppl": 4.565663596546523,
+      "en_ppl": 17.200492817350977,
+      "sec": 143.80687403678894,
+      "mcnemar_800": {
+        "n": 800,
+        "base_acc": 0.57625,
+        "cand_acc": 0.56375,
+        "delta_pp": -1.25,
+        "wins": 39,
+        "losses": 49,
+        "net": -10,
+        "p_value": 0.3373990368531191
+      }
+    },
+    "phB_loop_T3": {
+      "arc_e": 0.62,
+      "arc_c": 0.4925,
+      "arc_mean": 0.55625,
+      "ko_ppl": 4.5592356312270725,
+      "en_ppl": 17.215137154910078,
+      "sec": 173.872985124588,
+      "mcnemar_800": {
+        "n": 800,
+        "base_acc": 0.57625,
+        "cand_acc": 0.55625,
+        "delta_pp": -2.0,
+        "wins": 41,
+        "losses": 57,
+        "net": -16,
+        "p_value": 0.12929258395357324
+      }
+    },
+    "phB_loop_T3_cd": {
+      "arc_e": 0.62,
+      "arc_c": 0.5,
+      "arc_mean": 0.56,
+      "ko_ppl": 4.658213609107381,
+      "en_ppl": 17.78576697812893,
+      "sec": 174.00204205513,
+      "mcnemar_800": {
+        "n": 800,
+        "base_acc": 0.57625,
+        "cand_acc": 0.56,
+        "delta_pp": -1.625,
+        "wins": 44,
+        "losses": 57,
+        "net": -13,
+        "p_value": 0.2323004642847386
+      }
+    }
+  },
+  "part2_math200": {
+    "stock_T1": {
+      "ko_math": {
+        "acc": 0.59,
+        "correct": 59,
+        "total": 100,
+        "mean_tok": 220.16
+      },
+      "en_math": {
+        "acc": 0.8,
+        "correct": 80,
+        "total": 100,
+        "mean_tok": 235.37
+      },
+      "mean_math": 0.6950000000000001,
+      "sec": 701.9739048480988
+    },
+    "phB_ctrl_T1": {
+      "ko_math": {
+        "acc": 0.67,
+        "correct": 67,
+        "total": 100,
+        "mean_tok": 214.92
+      },
+      "en_math": {
+        "acc": 0.8,
+        "correct": 80,
+        "total": 100,
+        "mean_tok": 235.65
+      },
+      "mean_math": 0.7350000000000001,
+      "sec": 773.0186131000519,
+      "mcnemar": {
+        "ko": {
+          "n": 100,
+          "base_acc": 0.59,
+          "cand_acc": 0.67,
+          "delta_pp": 8.0,
+          "wins": 12,
+          "losses": 4,
+          "net": 8,
+          "p_value": 0.076812744140625
+        },
+        "en": {
+          "n": 100,
+          "base_acc": 0.8,
+          "cand_acc": 0.8,
+          "delta_pp": 0.0,
+          "wins": 1,
+          "losses": 1,
+          "net": 0,
+          "p_value": 1.0
+        },
+        "all": {
+          "n": 200,
+          "base_acc": 0.695,
+          "cand_acc": 0.735,
+          "delta_pp": 4.0,
+          "wins": 13,
+          "losses": 5,
+          "net": 8,
+          "p_value": 0.09625244140625
+        }
+      }
+    },
+    "phB_anchor_T2": {
+      "ko_math": {
+        "acc": 0.67,
+        "correct": 67,
+        "total": 100,
+        "mean_tok": 214.92
+      },
+      "en_math": {
+        "acc": 0.8,
+        "correct": 80,
+        "total": 100,
+        "mean_tok": 235.65
+      },
+      "mean_math": 0.7350000000000001,
+      "sec": 790.6432580947876,
+      "mcnemar": {
+        "ko": {
+          "n": 100,
+          "base_acc": 0.59,
+          "cand_acc": 0.67,
+          "delta_pp": 8.0,
+          "wins": 12,
+          "losses": 4,
+          "net": 8,
+          "p_value": 0.076812744140625
+        },
+        "en": {
+          "n": 100,
+          "base_acc": 0.8,
+          "cand_acc": 0.8,
+          "delta_pp": 0.0,
+          "wins": 1,
+          "losses": 1,
+          "net": 0,
+          "p_value": 1.0
+        },
+        "all": {
+          "n": 200,
+          "base_acc": 0.695,
+          "cand_acc": 0.735,
+          "delta_pp": 4.0,
+          "wins": 13,
+          "losses": 5,
+          "net": 8,
+          "p_value": 0.09625244140625
+        }
+      }
+    },
+    "phA_0LoRA_T3": {
+      "ko_math": {
+        "acc": 0.5,
+        "correct": 50,
+        "total": 100,
+        "mean_tok": 222.78
+      },
+      "en_math": {
+        "acc": 0.63,
+        "correct": 63,
+        "total": 100,
+        "mean_tok": 241.71
+      },
+      "mean_math": 0.565,
+      "sec": 1098.1392982006073,
+      "mcnemar": {
+        "ko": {
+          "n": 100,
+          "base_acc": 0.59,
+          "cand_acc": 0.5,
+          "delta_pp": -9.0,
+          "wins": 10,
+          "losses": 19,
+          "net": -9,
+          "p_value": 0.13604594767093658
+        },
+        "en": {
+          "n": 100,
+          "base_acc": 0.8,
+          "cand_acc": 0.63,
+          "delta_pp": -17.0,
+          "wins": 2,
+          "losses": 19,
+          "net": -17,
+          "p_value": 0.00022125244140625
+        },
+        "all": {
+          "n": 200,
+          "base_acc": 0.695,
+          "cand_acc": 0.565,
+          "delta_pp": -13.0,
+          "wins": 12,
+          "losses": 38,
+          "net": -26,
+          "p_value": 0.00030586400160359517
+        }
+      }
+    },
+    "phB_loop_T2": {
+      "ko_math": {
+        "acc": 0.61,
+        "correct": 61,
+        "total": 100,
+        "mean_tok": 197.92
+      },
+      "en_math": {
+        "acc": 0.73,
+        "correct": 73,
+        "total": 100,
+        "mean_tok": 213.57
+      },
+      "mean_math": 0.6699999999999999,
+      "sec": 878.0891518592834,
+      "mcnemar": {
+        "ko": {
+          "n": 100,
+          "base_acc": 0.59,
+          "cand_acc": 0.61,
+          "delta_pp": 2.0,
+          "wins": 12,
+          "losses": 10,
+          "net": 2,
+          "p_value": 0.8318119049072266
+        },
+        "en": {
+          "n": 100,
+          "base_acc": 0.8,
+          "cand_acc": 0.73,
+          "delta_pp": -7.000000000000001,
+          "wins": 7,
+          "losses": 14,
+          "net": -7,
+          "p_value": 0.18924713134765625
+        },
+        "all": {
+          "n": 200,
+          "base_acc": 0.695,
+          "cand_acc": 0.67,
+          "delta_pp": -2.5,
+          "wins": 19,
+          "losses": 24,
+          "net": -5,
+          "p_value": 0.542384011856484
+        }
+      }
+    },
+    "phB_loop_T3": {
+      "ko_math": {
+        "acc": 0.51,
+        "correct": 51,
+        "total": 100,
+        "mean_tok": 223.92
+      },
+      "en_math": {
+        "acc": 0.61,
+        "correct": 61,
+        "total": 100,
+        "mean_tok": 244.78
+      },
+      "mean_math": 0.56,
+      "sec": 1249.052741765976,
+      "mcnemar": {
+        "ko": {
+          "n": 100,
+          "base_acc": 0.59,
+          "cand_acc": 0.51,
+          "delta_pp": -8.0,
+          "wins": 7,
+          "losses": 15,
+          "net": -8,
+          "p_value": 0.13380050659179688
+        },
+        "en": {
+          "n": 100,
+          "base_acc": 0.8,
+          "cand_acc": 0.61,
+          "delta_pp": -19.0,
+          "wins": 2,
+          "losses": 21,
+          "net": -19,
+          "p_value": 6.604194641113281e-05
+        },
+        "all": {
+          "n": 200,
+          "base_acc": 0.695,
+          "cand_acc": 0.56,
+          "delta_pp": -13.5,
+          "wins": 9,
+          "losses": 36,
+          "net": -27,
+          "p_value": 6.57466324582856e-05
+        }
+      }
+    }
+  }
+}

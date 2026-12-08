@@ -1,0 +1,64 @@
+{
+  "stock_T1": {
+    "math500_acc": 0.64,
+    "math500_ok": 16,
+    "ksm_acc": 0.3333333333333333,
+    "ksm_ok": 5,
+    "all40_acc": 0.525,
+    "all40_ok": 21,
+    "mean_tok": 3555.375,
+    "med_tok": 4096.0,
+    "cap_hits": 23,
+    "mean_wall_s": 67.7676018834114,
+    "total_wall_m": 45.17956910133362,
+    "tok_s": 52.46422923621719
+  },
+  "loop_T2": {
+    "math500_acc": 0.52,
+    "math500_ok": 13,
+    "ksm_acc": 0.3333333333333333,
+    "ksm_ok": 5,
+    "all40_acc": 0.45,
+    "all40_ok": 18,
+    "mean_tok": 3097.45,
+    "med_tok": 4096.0,
+    "cap_hits": 21,
+    "mean_wall_s": 78.9693801164627,
+    "total_wall_m": 52.64696501493454,
+    "tok_s": 39.22343059337598,
+    "mcnemar_40": {
+      "n": 40,
+      "base_acc": 0.525,
+      "cand_acc": 0.45,
+      "delta_pp": -7.5,
+      "wins": 1,
+      "losses": 4,
+      "net": -3,
+      "p_value": 0.375
+    }
+  },
+  "loop_T3": {
+    "math500_acc": 0.6,
+    "math500_ok": 15,
+    "ksm_acc": 0.26666666666666666,
+    "ksm_ok": 4,
+    "all40_acc": 0.475,
+    "all40_ok": 19,
+    "mean_tok": 3142.25,
+    "med_tok": 4096.0,
+    "cap_hits": 22,
+    "mean_wall_s": 118.81612028479576,
+    "total_wall_m": 79.21166748603186,
+    "tok_s": 26.4463272531387,
+    "mcnemar_40": {
+      "n": 40,
+      "base_acc": 0.525,
+      "cand_acc": 0.475,
+      "delta_pp": -5.0,
+      "wins": 4,
+      "losses": 6,
+      "net": -2,
+      "p_value": 0.75390625
+    }
+  }
+}

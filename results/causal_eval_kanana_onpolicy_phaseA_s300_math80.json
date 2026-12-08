@@ -1,0 +1,115 @@
+{
+  "tag": "kanana_onpolicy_phaseA_s300_math80",
+  "adapter_dir": "checkpoints/kanana_onpolicy_v3_phaseA_final",
+  "gates": {
+    "gs_p1_mean": 0.0694199949502945,
+    "gs_p1_max": 0.31623485684394836,
+    "gm_p1_mean": 0.04976780712604523,
+    "gs_p2_mean": 0.06775425374507904,
+    "gs_p2_max": 0.27947095036506653,
+    "gm_p2_mean": 0.04741279035806656,
+    "mixer_gamma_mean": 0.05529858265072107,
+    "mixer_gamma_max": 0.06012483313679695,
+    "mixer_dkappa_mean": 0.0653646532446146
+  },
+  "arms": {
+    "stock_T1": {
+      "ko_math": {
+        "acc": 0.5,
+        "correct": 20,
+        "total": 40,
+        "mean_tok": 229.35
+      },
+      "en_math": {
+        "acc": 0.7,
+        "correct": 28,
+        "total": 40,
+        "mean_tok": 242.65
+      },
+      "mean_math": 0.6
+    },
+    "loop_T2": {
+      "ko_math": {
+        "acc": 0.6,
+        "correct": 24,
+        "total": 40,
+        "mean_tok": 197.4
+      },
+      "en_math": {
+        "acc": 0.725,
+        "correct": 29,
+        "total": 40,
+        "mean_tok": 227.025
+      },
+      "mean_math": 0.6625
+    },
+    "loop_T3": {
+      "ko_math": {
+        "acc": 0.625,
+        "correct": 25,
+        "total": 40,
+        "mean_tok": 205.1
+      },
+      "en_math": {
+        "acc": 0.675,
+        "correct": 27,
+        "total": 40,
+        "mean_tok": 240.175
+      },
+      "mean_math": 0.65
+    },
+    "loop_T3_cd025": {
+      "ko_math": {
+        "acc": 0.575,
+        "correct": 23,
+        "total": 40,
+        "mean_tok": 204.125
+      },
+      "en_math": {
+        "acc": 0.675,
+        "correct": 27,
+        "total": 40,
+        "mean_tok": 239.7
+      },
+      "mean_math": 0.625
+    }
+  },
+  "mcnemar_vs_stock": {
+    "loop_T2": {
+      "math": {
+        "n": 80,
+        "base_acc": 0.6,
+        "cand_acc": 0.6625,
+        "delta_pp": 6.25,
+        "wins": 8,
+        "losses": 3,
+        "net": 5,
+        "p_value": 0.2265625
+      }
+    },
+    "loop_T3": {
+      "math": {
+        "n": 80,
+        "base_acc": 0.6,
+        "cand_acc": 0.65,
+        "delta_pp": 5.0,
+        "wins": 9,
+        "losses": 5,
+        "net": 4,
+        "p_value": 0.4239501953125
+      }
+    },
+    "loop_T3_cd025": {
+      "math": {
+        "n": 80,
+        "base_acc": 0.6,
+        "cand_acc": 0.625,
+        "delta_pp": 2.5,
+        "wins": 7,
+        "losses": 5,
+        "net": 2,
+        "p_value": 0.7744140625
+      }
+    }
+  }
+}

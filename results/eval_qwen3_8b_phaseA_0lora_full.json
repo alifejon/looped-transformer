@@ -1,0 +1,355 @@
+{
+  "gates": {
+    "gs_p1_mean": 0.05322404205799103,
+    "gs_p1_max": 0.36851969361305237,
+    "gm_p1_mean": 0.045533183962106705,
+    "gs_p2_mean": 0.06480082869529724,
+    "gs_p2_max": 0.42539331316947937,
+    "gm_p2_mean": 0.051018837839365005,
+    "mixer_gamma_mean": 0.04842329196011027,
+    "mixer_gamma_max": 0.054232873022556305,
+    "mixer_dkappa_mean": 0.0567541845763723
+  },
+  "part1_arcc_ppl": {
+    "stock_T1": {
+      "arc_c": 0.5475,
+      "arc_c_correct": 219,
+      "ko_ppl": 3.834973862783728,
+      "en_ppl": 14.177969753363925,
+      "sec": 308.4013707637787
+    },
+    "loop_T2": {
+      "arc_c": 0.535,
+      "arc_c_correct": 214,
+      "ko_ppl": 3.8683713860316136,
+      "en_ppl": 12.862967976126102,
+      "sec": 409.2642078399658,
+      "mcnemar_arcc": {
+        "n": 400,
+        "base_acc": 0.5475,
+        "cand_acc": 0.535,
+        "delta_pp": -1.25,
+        "wins": 18,
+        "losses": 23,
+        "net": -5,
+        "p_value": 0.5327092552361137
+      }
+    },
+    "loop_T3": {
+      "arc_c": 0.545,
+      "arc_c_correct": 218,
+      "ko_ppl": 3.8522977173357935,
+      "en_ppl": 12.854162378298298,
+      "sec": 508.1096761226654,
+      "mcnemar_arcc": {
+        "n": 400,
+        "base_acc": 0.5475,
+        "cand_acc": 0.545,
+        "delta_pp": -0.25,
+        "wins": 22,
+        "losses": 23,
+        "net": -1,
+        "p_value": 1.0
+      }
+    },
+    "loop_T3_cd025": {
+      "arc_c": 0.5375,
+      "arc_c_correct": 215,
+      "ko_ppl": 3.9355779485091102,
+      "en_ppl": 13.19280049525907,
+      "sec": 505.950719833374,
+      "mcnemar_arcc": {
+        "n": 400,
+        "base_acc": 0.5475,
+        "cand_acc": 0.5375,
+        "delta_pp": -1.0,
+        "wins": 23,
+        "losses": 27,
+        "net": -4,
+        "p_value": 0.6718110337653656
+      }
+    }
+  },
+  "part2_think100": {
+    "stock_T1": {
+      "math500": {
+        "acc": 0.2,
+        "correct": 10,
+        "total": 50,
+        "mean_tok": 1530.48,
+        "med_tok": 1536.0,
+        "cap_hits": 49,
+        "mean_wall_s": 27.44629262447357,
+        "tok_s": 55.762722526512995
+      },
+      "ksm_ko": {
+        "acc": 0.0,
+        "correct": 0,
+        "total": 50,
+        "mean_tok": 1536.0,
+        "med_tok": 1536.0,
+        "cap_hits": 50,
+        "mean_wall_s": 27.930225648880004,
+        "tok_s": 54.994185127952704
+      },
+      "all100_acc": 0.1,
+      "all100_correct": 10,
+      "elapsed_sec": 2768.950170993805
+    },
+    "loop_T2": {
+      "math500": {
+        "acc": 0.4,
+        "correct": 20,
+        "total": 50,
+        "mean_tok": 1446.28,
+        "med_tok": 1536.0,
+        "cap_hits": 38,
+        "mean_wall_s": 34.98669415950775,
+        "tok_s": 41.33800105280792
+      },
+      "ksm_ko": {
+        "acc": 0.12,
+        "correct": 6,
+        "total": 50,
+        "mean_tok": 1508.74,
+        "med_tok": 1536.0,
+        "cap_hits": 46,
+        "mean_wall_s": 37.07573922634125,
+        "tok_s": 40.69345700133967
+      },
+      "all100_acc": 0.26,
+      "all100_correct": 26,
+      "elapsed_sec": 3603.2088499069214,
+      "mcnemar": {
+        "math500": {
+          "n": 50,
+          "base_acc": 0.2,
+          "cand_acc": 0.4,
+          "delta_pp": 20.0,
+          "wins": 11,
+          "losses": 1,
+          "net": 10,
+          "p_value": 0.00634765625
+        },
+        "ksm_ko": {
+          "n": 50,
+          "base_acc": 0.0,
+          "cand_acc": 0.12,
+          "delta_pp": 12.0,
+          "wins": 6,
+          "losses": 0,
+          "net": 6,
+          "p_value": 0.03125
+        },
+        "all100": {
+          "n": 100,
+          "base_acc": 0.1,
+          "cand_acc": 0.26,
+          "delta_pp": 16.0,
+          "wins": 17,
+          "losses": 1,
+          "net": 16,
+          "p_value": 0.00014495849609375
+        }
+      }
+    },
+    "loop_T3": {
+      "math500": {
+        "acc": 0.38,
+        "correct": 19,
+        "total": 50,
+        "mean_tok": 1460.08,
+        "med_tok": 1536.0,
+        "cap_hits": 41,
+        "mean_wall_s": 52.71991545200348,
+        "tok_s": 27.695036827767023
+      },
+      "ksm_ko": {
+        "acc": 0.02,
+        "correct": 1,
+        "total": 50,
+        "mean_tok": 1536.0,
+        "med_tok": 1536.0,
+        "cap_hits": 50,
+        "mean_wall_s": 55.50333239078522,
+        "tok_s": 27.674014042713768
+      },
+      "all100_acc": 0.2,
+      "all100_correct": 20,
+      "elapsed_sec": 5411.250303983688,
+      "mcnemar": {
+        "math500": {
+          "n": 50,
+          "base_acc": 0.2,
+          "cand_acc": 0.38,
+          "delta_pp": 18.0,
+          "wins": 9,
+          "losses": 0,
+          "net": 9,
+          "p_value": 0.00390625
+        },
+        "ksm_ko": {
+          "n": 50,
+          "base_acc": 0.0,
+          "cand_acc": 0.02,
+          "delta_pp": 2.0,
+          "wins": 1,
+          "losses": 0,
+          "net": 1,
+          "p_value": 1.0
+        },
+        "all100": {
+          "n": 100,
+          "base_acc": 0.1,
+          "cand_acc": 0.2,
+          "delta_pp": 10.0,
+          "wins": 10,
+          "losses": 0,
+          "net": 10,
+          "p_value": 0.001953125
+        }
+      }
+    }
+  },
+  "part3_direct100": {
+    "stock_T1": {
+      "math500": {
+        "acc": 0.56,
+        "correct": 28,
+        "total": 50,
+        "mean_tok": 564.08,
+        "med_tok": 617.0,
+        "cap_hits": 22,
+        "mean_wall_s": 12.01687017917633,
+        "tok_s": 46.94067519989332
+      },
+      "ksm_ko": {
+        "acc": 0.14,
+        "correct": 7,
+        "total": 50,
+        "mean_tok": 762.8,
+        "med_tok": 768.0,
+        "cap_hits": 45,
+        "mean_wall_s": 14.909776396751404,
+        "tok_s": 51.161062359473185
+      },
+      "all100_acc": 0.35,
+      "all100_correct": 35,
+      "elapsed_sec": 1346.4130401611328
+    },
+    "loop_T2": {
+      "math500": {
+        "acc": 0.48,
+        "correct": 24,
+        "total": 50,
+        "mean_tok": 488.3,
+        "med_tok": 570.0,
+        "cap_hits": 21,
+        "mean_wall_s": 11.857497601509094,
+        "tok_s": 41.18069565857255
+      },
+      "ksm_ko": {
+        "acc": 0.12,
+        "correct": 6,
+        "total": 50,
+        "mean_tok": 665.26,
+        "med_tok": 768.0,
+        "cap_hits": 35,
+        "mean_wall_s": 16.457517747879027,
+        "tok_s": 40.42286389669765
+      },
+      "all100_acc": 0.3,
+      "all100_correct": 30,
+      "elapsed_sec": 1415.8191781044006,
+      "mcnemar": {
+        "math500": {
+          "n": 50,
+          "base_acc": 0.56,
+          "cand_acc": 0.48,
+          "delta_pp": -8.0,
+          "wins": 4,
+          "losses": 8,
+          "net": -4,
+          "p_value": 0.3876953125
+        },
+        "ksm_ko": {
+          "n": 50,
+          "base_acc": 0.14,
+          "cand_acc": 0.12,
+          "delta_pp": -2.0,
+          "wins": 2,
+          "losses": 3,
+          "net": -1,
+          "p_value": 1.0
+        },
+        "all100": {
+          "n": 100,
+          "base_acc": 0.35,
+          "cand_acc": 0.3,
+          "delta_pp": -5.0,
+          "wins": 6,
+          "losses": 11,
+          "net": -5,
+          "p_value": 0.332305908203125
+        }
+      }
+    },
+    "loop_T3": {
+      "math500": {
+        "acc": 0.56,
+        "correct": 28,
+        "total": 50,
+        "mean_tok": 471.3,
+        "med_tok": 457.0,
+        "cap_hits": 16,
+        "mean_wall_s": 14.508990640640258,
+        "tok_s": 32.48330719022383
+      },
+      "ksm_ko": {
+        "acc": 0.1,
+        "correct": 5,
+        "total": 50,
+        "mean_tok": 665.76,
+        "med_tok": 768.0,
+        "cap_hits": 34,
+        "mean_wall_s": 20.865019335746766,
+        "tok_s": 31.907950301267824
+      },
+      "all100_acc": 0.33,
+      "all100_correct": 33,
+      "elapsed_sec": 1768.769091129303,
+      "mcnemar": {
+        "math500": {
+          "n": 50,
+          "base_acc": 0.56,
+          "cand_acc": 0.56,
+          "delta_pp": 0.0,
+          "wins": 5,
+          "losses": 5,
+          "net": 0,
+          "p_value": 1.0
+        },
+        "ksm_ko": {
+          "n": 50,
+          "base_acc": 0.14,
+          "cand_acc": 0.1,
+          "delta_pp": -4.0,
+          "wins": 2,
+          "losses": 4,
+          "net": -2,
+          "p_value": 0.6875
+        },
+        "all100": {
+          "n": 100,
+          "base_acc": 0.35,
+          "cand_acc": 0.33,
+          "delta_pp": -2.0,
+          "wins": 7,
+          "losses": 9,
+          "net": -2,
+          "p_value": 0.803619384765625
+        }
+      }
+    }
+  }
+}

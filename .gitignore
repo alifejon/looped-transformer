@@ -3,6 +3,8 @@ checkpoints/
 hf_upload/
 results/*.npy
 results/*.npz
+results/*.jsonl
+results/*.screened
 
 # Python / macOS caches
 __pycache__/
